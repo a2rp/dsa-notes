@@ -76,6 +76,7 @@ This course contains 76 chapters. Each chapter includes an original explanation,
 - [Chapter 068 - Prioritize Work with Heaps](./chapters/068-prioritize-work-with-heaps.md)
 - [Chapter 069 - Explore Recursion and Backtracking](./chapters/069-explore-recursion-and-backtracking.md)
 - [Chapter 070 - Solve Array Problems with Reusable Patterns](./chapters/070-solve-array-problems-with-reusable-patterns.md)
+- [Chapter 071 - Add Essential Graph Tools](./chapters/071-add-essential-graph-tools.md)
 
 ## How to study
 
@@ -90,6 +91,7 @@ This course contains 76 chapters. Each chapter includes an original explanation,
 Foundations and arrays -> sorting and searching -> linked lists and containers -> trees -> graphs and graph algorithms -> complexity -> greedy and dynamic programming -> review and a paced study plan.
 
 Complexity describes growth as input size increases; actual runtime also depends on hardware, compiler, and data.
+
 
 
 
