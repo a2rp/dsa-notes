@@ -74,6 +74,8 @@ Every chapter has a plain-language explanation, worked examples, practice questi
 
 - [Chapter 034 - Detect Cycles in a Graph](./chapters/034-detect-cycles-in-a-graph.md)
 
+- [Chapter 035 - Choose a Shortest-Path Method](./chapters/035-choose-a-shortest-path-method.md)
+
 ## Study sequence
 
 1. Build the foundations and learn to trace algorithms.
