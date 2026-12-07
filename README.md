@@ -80,6 +80,8 @@ Every chapter has a plain-language explanation, worked examples, practice questi
 
 - [Chapter 037 - Handle Negative Edges with Bellman–Ford](./chapters/037-handle-negative-edges-with-bellman-ford.md)
 
+- [Chapter 038 - Connect Every Vertex with a Minimum Spanning Tree](./chapters/038-connect-every-vertex-with-a-minimum-spanning-tree.md)
+
 ## Study sequence
 
 1. Build the foundations and learn to trace algorithms.
