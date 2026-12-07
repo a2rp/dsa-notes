@@ -64,6 +64,8 @@ Every chapter has a plain-language explanation, worked examples, practice questi
 
 - [Chapter 029 - Organize Ordered Keys with a Binary Search Tree](./chapters/029-organize-ordered-keys-with-a-binary-search-tree.md)
 
+- [Chapter 030 - Keep Search Trees Balanced with AVL Rules](./chapters/030-keep-search-trees-balanced-with-avl-rules.md)
+
 ## Study sequence
 
 1. Build the foundations and learn to trace algorithms.
