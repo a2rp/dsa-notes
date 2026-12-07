@@ -66,6 +66,8 @@ Every chapter has a plain-language explanation, worked examples, practice questi
 
 - [Chapter 030 - Keep Search Trees Balanced with AVL Rules](./chapters/030-keep-search-trees-balanced-with-avl-rules.md)
 
+- [Chapter 031 - Read Graphs as Networks](./chapters/031-read-graphs-as-networks.md)
+
 ## Study sequence
 
 1. Build the foundations and learn to trace algorithms.
