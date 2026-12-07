@@ -98,6 +98,8 @@ Every chapter has a plain-language explanation, worked examples, practice questi
 
 - [Chapter 046 - Analyze Selection Sort Complexity](./chapters/046-analyze-selection-sort-complexity.md)
 
+- [Chapter 047 - Analyze Insertion Sort Complexity](./chapters/047-analyze-insertion-sort-complexity.md)
+
 ## Study sequence
 
 1. Build the foundations and learn to trace algorithms.
