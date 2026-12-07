@@ -10,6 +10,8 @@ Every chapter has a plain-language explanation, worked examples, practice questi
 
 - [Chapter 002 - Understand Data Structures and Algorithms](./chapters/002-understand-data-structures-and-algorithms.md)
 
+- [Chapter 003 - Build a Simple Algorithm Step by Step](./chapters/003-build-a-simple-algorithm-step-by-step.md)
+
 ## Study sequence
 
 1. Build the foundations and learn to trace algorithms.
