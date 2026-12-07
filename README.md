@@ -42,6 +42,8 @@ Every chapter has a plain-language explanation, worked examples, practice questi
 
 - [Chapter 018 - Use a Stack for Last-In, First-Out Work](./chapters/018-use-a-stack-for-last-in-first-out-work.md)
 
+- [Chapter 019 - Schedule Work with a Queue](./chapters/019-schedule-work-with-a-queue.md)
+
 ## Study sequence
 
 1. Build the foundations and learn to trace algorithms.
