@@ -82,6 +82,8 @@ This course contains 76 chapters. Each chapter includes an original explanation,
 - [Chapter 074 - Answer Range Queries with Fenwick and Segment Trees](./chapters/074-answer-range-queries-with-fenwick-and-segment-trees.md)
 - [Chapter 075 - Recognize Classic Dynamic Programming Patterns](./chapters/075-recognize-classic-dynamic-programming-patterns.md)
 
+- [Chapter 076 - Prove Correctness and Analyze Real Costs](./chapters/076-prove-correctness-and-analyze-real-costs.md)
+
 ## How to study
 
 1. Write down the input, output, constraints, and edge cases.
@@ -92,9 +94,10 @@ This course contains 76 chapters. Each chapter includes an original explanation,
 
 ## Learning path
 
-Foundations and arrays -> sorting and searching -> linked lists and containers -> trees -> graphs and graph algorithms -> complexity -> greedy and dynamic programming -> review and a paced study plan.
+Foundations and arrays -> sorting, searching, and reusable patterns -> linked lists, heaps, and range-query structures -> trees and graph algorithms -> string algorithms -> complexity and correctness -> greedy and dynamic programming -> review and a paced study plan.
 
 Complexity describes growth as input size increases; actual runtime also depends on hardware, compiler, and data.
+
 
 
 
