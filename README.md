@@ -104,6 +104,8 @@ Every chapter has a plain-language explanation, worked examples, practice questi
 
 - [Chapter 049 - Analyze Counting Sort Complexity](./chapters/049-analyze-counting-sort-complexity.md)
 
+- [Chapter 050 - Analyze Radix Sort Complexity](./chapters/050-analyze-radix-sort-complexity.md)
+
 ## Study sequence
 
 1. Build the foundations and learn to trace algorithms.
