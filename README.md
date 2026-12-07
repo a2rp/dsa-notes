@@ -118,6 +118,8 @@ Every chapter has a plain-language explanation, worked examples, practice questi
 
 - [Chapter 056 - Compress Symbols with Huffman Coding](./chapters/056-compress-symbols-with-huffman-coding.md)
 
+- [Chapter 057 - Explore the Traveling Salesperson Problem](./chapters/057-explore-the-traveling-salesperson-problem.md)
+
 ## Study sequence
 
 1. Build the foundations and learn to trace algorithms.
