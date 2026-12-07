@@ -114,6 +114,8 @@ Every chapter has a plain-language explanation, worked examples, practice questi
 
 - [Chapter 054 - Review with a Mixed DSA Exam](./chapters/054-review-with-a-mixed-dsa-exam.md)
 
+- [Chapter 055 - Find a Greatest Common Divisor with Euclid](./chapters/055-find-a-greatest-common-divisor-with-euclid.md)
+
 ## Study sequence
 
 1. Build the foundations and learn to trace algorithms.
