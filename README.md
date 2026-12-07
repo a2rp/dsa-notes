@@ -50,6 +50,8 @@ Every chapter has a plain-language explanation, worked examples, practice questi
 
 - [Chapter 022 - Map Keys to Values](./chapters/022-map-keys-to-values.md)
 
+- [Chapter 023 - Understand Trees and Their Vocabulary](./chapters/023-understand-trees-and-their-vocabulary.md)
+
 ## Study sequence
 
 1. Build the foundations and learn to trace algorithms.
