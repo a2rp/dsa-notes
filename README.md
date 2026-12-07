@@ -34,6 +34,8 @@ Every chapter has a plain-language explanation, worked examples, practice questi
 
 - [Chapter 014 - Model Data with Linked Lists](./chapters/014-model-data-with-linked-lists.md)
 
+- [Chapter 015 - Understand Linked-List Memory](./chapters/015-understand-linked-list-memory.md)
+
 ## Study sequence
 
 1. Build the foundations and learn to trace algorithms.
