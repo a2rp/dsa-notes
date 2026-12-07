@@ -78,6 +78,7 @@ This course contains 76 chapters. Each chapter includes an original explanation,
 - [Chapter 070 - Solve Array Problems with Reusable Patterns](./chapters/070-solve-array-problems-with-reusable-patterns.md)
 - [Chapter 071 - Add Essential Graph Tools](./chapters/071-add-essential-graph-tools.md)
 - [Chapter 072 - Measure and Query Binary Trees](./chapters/072-measure-and-query-binary-trees.md)
+- [Chapter 073 - Search Text with Tries and String Algorithms](./chapters/073-search-text-with-tries-and-string-algorithms.md)
 
 ## How to study
 
@@ -92,6 +93,7 @@ This course contains 76 chapters. Each chapter includes an original explanation,
 Foundations and arrays -> sorting and searching -> linked lists and containers -> trees -> graphs and graph algorithms -> complexity -> greedy and dynamic programming -> review and a paced study plan.
 
 Complexity describes growth as input size increases; actual runtime also depends on hardware, compiler, and data.
+
 
 
 
