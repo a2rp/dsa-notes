@@ -124,6 +124,8 @@ Every chapter has a plain-language explanation, worked examples, practice questi
 
 - [Chapter 059 - Speed Up Recursion with Memoization](./chapters/059-speed-up-recursion-with-memoization.md)
 
+- [Chapter 060 - Build Solutions Bottom-Up with Tabulation](./chapters/060-build-solutions-bottom-up-with-tabulation.md)
+
 ## Study sequence
 
 1. Build the foundations and learn to trace algorithms.
