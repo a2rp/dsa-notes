@@ -8,6 +8,8 @@ Every chapter has a plain-language explanation, worked examples, practice questi
 
 - [Chapter 001 - Follow the DSA Learning Roadmap](./chapters/001-follow-the-dsa-learning-roadmap.md)
 
+- [Chapter 002 - Understand Data Structures and Algorithms](./chapters/002-understand-data-structures-and-algorithms.md)
+
 ## Study sequence
 
 1. Build the foundations and learn to trace algorithms.
