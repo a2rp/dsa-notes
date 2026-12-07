@@ -120,6 +120,8 @@ Every chapter has a plain-language explanation, worked examples, practice questi
 
 - [Chapter 057 - Explore the Traveling Salesperson Problem](./chapters/057-explore-the-traveling-salesperson-problem.md)
 
+- [Chapter 058 - Choose Items with the 0/1 Knapsack Problem](./chapters/058-choose-items-with-the-0-1-knapsack-problem.md)
+
 ## Study sequence
 
 1. Build the foundations and learn to trace algorithms.
