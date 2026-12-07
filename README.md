@@ -84,6 +84,8 @@ Every chapter has a plain-language explanation, worked examples, practice questi
 
 - [Chapter 039 - Grow a Minimum Spanning Tree with Prim](./chapters/039-grow-a-minimum-spanning-tree-with-prim.md)
 
+- [Chapter 040 - Build a Minimum Spanning Tree with Kruskal](./chapters/040-build-a-minimum-spanning-tree-with-kruskal.md)
+
 ## Study sequence
 
 1. Build the foundations and learn to trace algorithms.
