@@ -112,6 +112,8 @@ Every chapter has a plain-language explanation, worked examples, practice questi
 
 - [Chapter 053 - Analyze Binary Search Complexity](./chapters/053-analyze-binary-search-complexity.md)
 
+- [Chapter 054 - Review with a Mixed DSA Exam](./chapters/054-review-with-a-mixed-dsa-exam.md)
+
 ## Study sequence
 
 1. Build the foundations and learn to trace algorithms.
