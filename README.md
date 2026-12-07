@@ -60,6 +60,8 @@ Every chapter has a plain-language explanation, worked examples, practice questi
 
 - [Chapter 027 - Visit a Tree in Postorder](./chapters/027-visit-a-tree-in-postorder.md)
 
+- [Chapter 028 - Store a Complete Binary Tree in an Array](./chapters/028-store-a-complete-binary-tree-in-an-array.md)
+
 ## Study sequence
 
 1. Build the foundations and learn to trace algorithms.
