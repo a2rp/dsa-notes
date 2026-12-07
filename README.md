@@ -56,6 +56,8 @@ Every chapter has a plain-language explanation, worked examples, practice questi
 
 - [Chapter 025 - Visit a Tree in Preorder](./chapters/025-visit-a-tree-in-preorder.md)
 
+- [Chapter 026 - Visit a Tree Inorder](./chapters/026-visit-a-tree-inorder.md)
+
 ## Study sequence
 
 1. Build the foundations and learn to trace algorithms.
