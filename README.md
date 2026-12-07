@@ -44,6 +44,8 @@ Every chapter has a plain-language explanation, worked examples, practice questi
 
 - [Chapter 019 - Schedule Work with a Queue](./chapters/019-schedule-work-with-a-queue.md)
 
+- [Chapter 020 - Store Keys in a Hash Table](./chapters/020-store-keys-in-a-hash-table.md)
+
 ## Study sequence
 
 1. Build the foundations and learn to trace algorithms.
