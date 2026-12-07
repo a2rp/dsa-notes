@@ -126,6 +126,8 @@ Every chapter has a plain-language explanation, worked examples, practice questi
 
 - [Chapter 060 - Build Solutions Bottom-Up with Tabulation](./chapters/060-build-solutions-bottom-up-with-tabulation.md)
 
+- [Chapter 061 - Recognize and Design Dynamic Programming](./chapters/061-recognize-and-design-dynamic-programming.md)
+
 ## Study sequence
 
 1. Build the foundations and learn to trace algorithms.
