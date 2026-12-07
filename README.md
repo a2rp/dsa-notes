@@ -52,6 +52,8 @@ Every chapter has a plain-language explanation, worked examples, practice questi
 
 - [Chapter 023 - Understand Trees and Their Vocabulary](./chapters/023-understand-trees-and-their-vocabulary.md)
 
+- [Chapter 024 - Represent a Binary Tree](./chapters/024-represent-a-binary-tree.md)
+
 ## Study sequence
 
 1. Build the foundations and learn to trace algorithms.
