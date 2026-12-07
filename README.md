@@ -36,6 +36,8 @@ Every chapter has a plain-language explanation, worked examples, practice questi
 
 - [Chapter 015 - Understand Linked-List Memory](./chapters/015-understand-linked-list-memory.md)
 
+- [Chapter 016 - Choose a Linked-List Shape](./chapters/016-choose-a-linked-list-shape.md)
+
 ## Study sequence
 
 1. Build the foundations and learn to trace algorithms.
