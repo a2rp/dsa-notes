@@ -16,6 +16,8 @@ Every chapter has a plain-language explanation, worked examples, practice questi
 
 - [Chapter 005 - Sort Values with Bubble Sort](./chapters/005-sort-values-with-bubble-sort.md)
 
+- [Chapter 006 - Place Minimums with Selection Sort](./chapters/006-place-minimums-with-selection-sort.md)
+
 ## Study sequence
 
 1. Build the foundations and learn to trace algorithms.
