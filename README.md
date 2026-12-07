@@ -12,6 +12,8 @@ Every chapter has a plain-language explanation, worked examples, practice questi
 
 - [Chapter 003 - Build a Simple Algorithm Step by Step](./chapters/003-build-a-simple-algorithm-step-by-step.md)
 
+- [Chapter 004 - Store Values in an Array](./chapters/004-store-values-in-an-array.md)
+
 ## Study sequence
 
 1. Build the foundations and learn to trace algorithms.
