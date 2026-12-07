@@ -108,6 +108,8 @@ Every chapter has a plain-language explanation, worked examples, practice questi
 
 - [Chapter 051 - Analyze Merge Sort Complexity](./chapters/051-analyze-merge-sort-complexity.md)
 
+- [Chapter 052 - Analyze Linear Search Complexity](./chapters/052-analyze-linear-search-complexity.md)
+
 ## Study sequence
 
 1. Build the foundations and learn to trace algorithms.
