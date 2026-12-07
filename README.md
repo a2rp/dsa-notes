@@ -72,6 +72,8 @@ Every chapter has a plain-language explanation, worked examples, practice questi
 
 - [Chapter 033 - Traverse Graphs with BFS and DFS](./chapters/033-traverse-graphs-with-bfs-and-dfs.md)
 
+- [Chapter 034 - Detect Cycles in a Graph](./chapters/034-detect-cycles-in-a-graph.md)
+
 ## Study sequence
 
 1. Build the foundations and learn to trace algorithms.
