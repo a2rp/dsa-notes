@@ -1,4 +1,4 @@
-+# Chapter 050 - Analyze Radix Sort Complexity
+# Chapter 050 - Analyze Radix Sort Complexity
 
 ## Core idea
 

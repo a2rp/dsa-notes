@@ -1,4 +1,4 @@
-+# Chapter 022 - Map Keys to Values
+# Chapter 022 - Map Keys to Values
 
 ## Core idea
 

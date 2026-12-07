@@ -1,4 +1,4 @@
-+# Chapter 007 - Build a Sorted Prefix with Insertion Sort
+# Chapter 007 - Build a Sorted Prefix with Insertion Sort
 
 ## Core idea
 

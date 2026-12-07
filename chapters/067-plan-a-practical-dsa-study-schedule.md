@@ -1,4 +1,4 @@
-+# Chapter 067 - Plan a Practical DSA Study Schedule
+# Chapter 067 - Plan a Practical DSA Study Schedule
 
 ## Core idea
 

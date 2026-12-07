@@ -1,4 +1,4 @@
-+# Chapter 010 - Sort Digits with Radix Sort
+# Chapter 010 - Sort Digits with Radix Sort
 
 ## Core idea
 

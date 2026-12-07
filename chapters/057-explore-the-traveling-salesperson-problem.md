@@ -1,4 +1,4 @@
-+# Chapter 057 - Explore the Traveling Salesperson Problem
+# Chapter 057 - Explore the Traveling Salesperson Problem
 
 ## Core idea
 

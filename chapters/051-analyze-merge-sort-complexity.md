@@ -1,4 +1,4 @@
-+# Chapter 051 - Analyze Merge Sort Complexity
+# Chapter 051 - Analyze Merge Sort Complexity
 
 ## Core idea
 

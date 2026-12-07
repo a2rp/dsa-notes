@@ -1,4 +1,4 @@
-+# Chapter 054 - Review with a Mixed DSA Exam
+# Chapter 054 - Review with a Mixed DSA Exam
 
 ## Core idea
 

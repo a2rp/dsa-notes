@@ -1,4 +1,4 @@
-+# Chapter 032 - Represent a Graph in Code
+# Chapter 032 - Represent a Graph in Code
 
 ## Core idea
 

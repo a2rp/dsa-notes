@@ -1,4 +1,4 @@
-+# Chapter 066 - Follow the DSA Course Syllabus
+# Chapter 066 - Follow the DSA Course Syllabus
 
 ## Core idea
 

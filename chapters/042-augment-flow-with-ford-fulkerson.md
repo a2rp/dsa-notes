@@ -1,4 +1,4 @@
-+# Chapter 042 - Augment Flow with Ford–Fulkerson
+# Chapter 042 - Augment Flow with Ford–Fulkerson
 
 ## Core idea
 

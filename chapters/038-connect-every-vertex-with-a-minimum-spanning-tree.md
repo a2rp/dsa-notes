@@ -1,4 +1,4 @@
-+# Chapter 038 - Connect Every Vertex with a Minimum Spanning Tree
+# Chapter 038 - Connect Every Vertex with a Minimum Spanning Tree
 
 ## Core idea
 

@@ -1,4 +1,4 @@
-+# Chapter 017 - Perform Linked-List Operations
+# Chapter 017 - Perform Linked-List Operations
 
 ## Core idea
 

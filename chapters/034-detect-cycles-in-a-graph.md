@@ -1,4 +1,4 @@
-+# Chapter 034 - Detect Cycles in a Graph
+# Chapter 034 - Detect Cycles in a Graph
 
 ## Core idea
 

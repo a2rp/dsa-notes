@@ -1,4 +1,4 @@
-+# Chapter 052 - Analyze Linear Search Complexity
+# Chapter 052 - Analyze Linear Search Complexity
 
 ## Core idea
 

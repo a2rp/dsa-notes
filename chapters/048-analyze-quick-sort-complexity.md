@@ -1,4 +1,4 @@
-+# Chapter 048 - Analyze Quick Sort Complexity
+# Chapter 048 - Analyze Quick Sort Complexity
 
 ## Core idea
 

@@ -1,4 +1,4 @@
-+# Chapter 019 - Schedule Work with a Queue
+# Chapter 019 - Schedule Work with a Queue
 
 ## Core idea
 

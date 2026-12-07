@@ -1,4 +1,4 @@
-+# Chapter 030 - Keep Search Trees Balanced with AVL Rules
+# Chapter 030 - Keep Search Trees Balanced with AVL Rules
 
 ## Core idea
 

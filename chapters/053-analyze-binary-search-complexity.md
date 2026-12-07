@@ -1,4 +1,4 @@
-+# Chapter 053 - Analyze Binary Search Complexity
+# Chapter 053 - Analyze Binary Search Complexity
 
 ## Core idea
 

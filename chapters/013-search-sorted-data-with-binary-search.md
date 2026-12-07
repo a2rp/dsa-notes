@@ -1,4 +1,4 @@
-+# Chapter 013 - Search Sorted Data with Binary Search
+# Chapter 013 - Search Sorted Data with Binary Search
 
 ## Core idea
 

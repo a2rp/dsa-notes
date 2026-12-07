@@ -1,4 +1,4 @@
-+# Chapter 018 - Use a Stack for Last-In, First-Out Work
+# Chapter 018 - Use a Stack for Last-In, First-Out Work
 
 ## Core idea
 

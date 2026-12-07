@@ -1,4 +1,4 @@
-+# Chapter 062 - Make Local Choices with Greedy Algorithms
+# Chapter 062 - Make Local Choices with Greedy Algorithms
 
 ## Core idea
 

@@ -1,4 +1,4 @@
-+# Chapter 025 - Visit a Tree in Preorder
+# Chapter 025 - Visit a Tree in Preorder
 
 ## Core idea
 

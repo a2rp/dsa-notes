@@ -1,4 +1,4 @@
-+# Chapter 058 - Choose Items with the 0/1 Knapsack Problem
+# Chapter 058 - Choose Items with the 0/1 Knapsack Problem
 
 ## Core idea
 

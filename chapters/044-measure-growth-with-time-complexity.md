@@ -1,4 +1,4 @@
-+# Chapter 044 - Measure Growth with Time Complexity
+# Chapter 044 - Measure Growth with Time Complexity
 
 ## Core idea
 

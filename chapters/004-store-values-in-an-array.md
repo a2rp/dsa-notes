@@ -1,4 +1,4 @@
-+# Chapter 004 - Store Values in an Array
+# Chapter 004 - Store Values in an Array
 
 ## Core idea
 

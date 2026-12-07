@@ -1,4 +1,4 @@
-+# Chapter 039 - Grow a Minimum Spanning Tree with Prim
+# Chapter 039 - Grow a Minimum Spanning Tree with Prim
 
 ## Core idea
 

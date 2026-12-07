@@ -1,4 +1,4 @@
-+# Chapter 014 - Model Data with Linked Lists
+# Chapter 014 - Model Data with Linked Lists
 
 ## Core idea
 

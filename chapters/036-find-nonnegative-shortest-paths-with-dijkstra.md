@@ -1,4 +1,4 @@
-+# Chapter 036 - Find Nonnegative Shortest Paths with Dijkstra
+# Chapter 036 - Find Nonnegative Shortest Paths with Dijkstra
 
 ## Core idea
 

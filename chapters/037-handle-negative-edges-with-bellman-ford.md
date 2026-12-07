@@ -1,4 +1,4 @@
-+# Chapter 037 - Handle Negative Edges with Bellman–Ford
+# Chapter 037 - Handle Negative Edges with Bellman–Ford
 
 ## Core idea
 

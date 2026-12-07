@@ -1,4 +1,4 @@
-+# Chapter 043 - Find Augmenting Paths with Edmonds–Karp
+# Chapter 043 - Find Augmenting Paths with Edmonds–Karp
 
 ## Core idea
 

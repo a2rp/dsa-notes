@@ -1,4 +1,4 @@
-+# Chapter 028 - Store a Complete Binary Tree in an Array
+# Chapter 028 - Store a Complete Binary Tree in an Array
 
 ## Core idea
 

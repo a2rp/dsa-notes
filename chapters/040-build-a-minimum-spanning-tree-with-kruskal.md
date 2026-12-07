@@ -1,4 +1,4 @@
-+# Chapter 040 - Build a Minimum Spanning Tree with Kruskal
+# Chapter 040 - Build a Minimum Spanning Tree with Kruskal
 
 ## Core idea
 

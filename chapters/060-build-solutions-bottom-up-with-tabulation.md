@@ -1,4 +1,4 @@
-+# Chapter 060 - Build Solutions Bottom-Up with Tabulation
+# Chapter 060 - Build Solutions Bottom-Up with Tabulation
 
 ## Core idea
 

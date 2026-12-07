@@ -1,4 +1,4 @@
-+# Chapter 009 - Sort a Small Integer Range with Counting Sort
+# Chapter 009 - Sort a Small Integer Range with Counting Sort
 
 ## Core idea
 

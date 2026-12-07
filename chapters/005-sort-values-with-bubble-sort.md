@@ -1,4 +1,4 @@
-+# Chapter 005 - Sort Values with Bubble Sort
+# Chapter 005 - Sort Values with Bubble Sort
 
 ## Core idea
 

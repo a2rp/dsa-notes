@@ -1,4 +1,4 @@
-+# Chapter 045 - Analyze Bubble Sort Complexity
+# Chapter 045 - Analyze Bubble Sort Complexity
 
 ## Core idea
 

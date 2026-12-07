@@ -1,4 +1,4 @@
-+# Chapter 065 - Check Understanding with a Solved DSA Quiz
+# Chapter 065 - Check Understanding with a Solved DSA Quiz
 
 ## Core idea
 

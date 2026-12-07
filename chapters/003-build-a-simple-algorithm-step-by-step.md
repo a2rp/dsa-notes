@@ -1,4 +1,4 @@
-+# Chapter 003 - Build a Simple Algorithm Step by Step
+# Chapter 003 - Build a Simple Algorithm Step by Step
 
 ## Core idea
 

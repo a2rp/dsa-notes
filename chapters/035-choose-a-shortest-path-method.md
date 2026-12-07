@@ -1,4 +1,4 @@
-+# Chapter 035 - Choose a Shortest-Path Method
+# Chapter 035 - Choose a Shortest-Path Method
 
 ## Core idea
 

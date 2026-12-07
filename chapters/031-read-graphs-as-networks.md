@@ -1,4 +1,4 @@
-+# Chapter 031 - Read Graphs as Networks
+# Chapter 031 - Read Graphs as Networks
 
 ## Core idea
 

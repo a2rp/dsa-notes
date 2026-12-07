@@ -1,4 +1,4 @@
-+# Chapter 023 - Understand Trees and Their Vocabulary
+# Chapter 023 - Understand Trees and Their Vocabulary
 
 ## Core idea
 

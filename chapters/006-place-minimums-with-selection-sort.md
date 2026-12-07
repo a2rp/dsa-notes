@@ -1,4 +1,4 @@
-+# Chapter 006 - Place Minimums with Selection Sort
+# Chapter 006 - Place Minimums with Selection Sort
 
 ## Core idea
 

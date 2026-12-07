@@ -1,4 +1,4 @@
-+# Chapter 033 - Traverse Graphs with BFS and DFS
+# Chapter 033 - Traverse Graphs with BFS and DFS
 
 ## Core idea
 

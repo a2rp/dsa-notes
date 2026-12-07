@@ -1,4 +1,4 @@
-+# Chapter 029 - Organize Ordered Keys with a Binary Search Tree
+# Chapter 029 - Organize Ordered Keys with a Binary Search Tree
 
 ## Core idea
 

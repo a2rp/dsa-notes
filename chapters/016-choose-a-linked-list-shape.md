@@ -1,4 +1,4 @@
-+# Chapter 016 - Choose a Linked-List Shape
+# Chapter 016 - Choose a Linked-List Shape
 
 ## Core idea
 

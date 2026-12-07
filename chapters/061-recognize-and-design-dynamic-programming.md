@@ -1,4 +1,4 @@
-+# Chapter 061 - Recognize and Design Dynamic Programming
+# Chapter 061 - Recognize and Design Dynamic Programming
 
 ## Core idea
 

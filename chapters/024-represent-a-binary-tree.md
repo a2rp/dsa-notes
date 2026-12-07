@@ -1,4 +1,4 @@
-+# Chapter 024 - Represent a Binary Tree
+# Chapter 024 - Represent a Binary Tree
 
 ## Core idea
 

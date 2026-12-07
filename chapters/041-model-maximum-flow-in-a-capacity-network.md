@@ -1,4 +1,4 @@
-+# Chapter 041 - Model Maximum Flow in a Capacity Network
+# Chapter 041 - Model Maximum Flow in a Capacity Network
 
 ## Core idea
 

@@ -1,4 +1,4 @@
-+# Chapter 002 - Understand Data Structures and Algorithms
+# Chapter 002 - Understand Data Structures and Algorithms
 
 ## Core idea
 

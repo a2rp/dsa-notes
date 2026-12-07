@@ -1,4 +1,4 @@
-+# Chapter 056 - Compress Symbols with Huffman Coding
+# Chapter 056 - Compress Symbols with Huffman Coding
 
 ## Core idea
 

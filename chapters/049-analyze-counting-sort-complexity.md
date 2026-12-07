@@ -1,4 +1,4 @@
-+# Chapter 049 - Analyze Counting Sort Complexity
+# Chapter 049 - Analyze Counting Sort Complexity
 
 ## Core idea
 

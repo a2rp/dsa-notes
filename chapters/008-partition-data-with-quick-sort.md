@@ -1,4 +1,4 @@
-+# Chapter 008 - Partition Data with Quick Sort
+# Chapter 008 - Partition Data with Quick Sort
 
 ## Core idea
 

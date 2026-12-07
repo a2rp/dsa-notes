@@ -1,4 +1,4 @@
-+# Chapter 020 - Store Keys in a Hash Table
+# Chapter 020 - Store Keys in a Hash Table
 
 ## Core idea
 

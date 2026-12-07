@@ -1,4 +1,4 @@
-+# Chapter 026 - Visit a Tree Inorder
+# Chapter 026 - Visit a Tree Inorder
 
 ## Core idea
 

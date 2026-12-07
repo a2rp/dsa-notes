@@ -1,4 +1,4 @@
-+# Chapter 047 - Analyze Insertion Sort Complexity
+# Chapter 047 - Analyze Insertion Sort Complexity
 
 ## Core idea
 

@@ -1,4 +1,4 @@
-+# Chapter 011 - Merge Sorted Halves with Merge Sort
+# Chapter 011 - Merge Sorted Halves with Merge Sort
 
 ## Core idea
 

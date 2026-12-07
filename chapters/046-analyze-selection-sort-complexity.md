@@ -1,4 +1,4 @@
-+# Chapter 046 - Analyze Selection Sort Complexity
+# Chapter 046 - Analyze Selection Sort Complexity
 
 ## Core idea
 

@@ -1,4 +1,4 @@
-+# Chapter 063 - Learn from Worked DSA Examples
+# Chapter 063 - Learn from Worked DSA Examples
 
 ## Core idea
 

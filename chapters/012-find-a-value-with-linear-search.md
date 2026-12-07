@@ -1,4 +1,4 @@
-+# Chapter 012 - Find a Value with Linear Search
+# Chapter 012 - Find a Value with Linear Search
 
 ## Core idea
 

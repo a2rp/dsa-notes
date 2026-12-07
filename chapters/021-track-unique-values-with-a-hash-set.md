@@ -1,4 +1,4 @@
-+# Chapter 021 - Track Unique Values with a Hash Set
+# Chapter 021 - Track Unique Values with a Hash Set
 
 ## Core idea
 

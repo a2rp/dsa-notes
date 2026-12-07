@@ -1,4 +1,4 @@
-+# Chapter 027 - Visit a Tree in Postorder
+# Chapter 027 - Visit a Tree in Postorder
 
 ## Core idea
 

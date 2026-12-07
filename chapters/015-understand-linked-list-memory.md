@@ -1,4 +1,4 @@
-+# Chapter 015 - Understand Linked-List Memory
+# Chapter 015 - Understand Linked-List Memory
 
 ## Core idea
 

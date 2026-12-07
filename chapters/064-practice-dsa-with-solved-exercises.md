@@ -1,4 +1,4 @@
-+# Chapter 064 - Practice DSA with Solved Exercises
+# Chapter 064 - Practice DSA with Solved Exercises
 
 ## Core idea
 

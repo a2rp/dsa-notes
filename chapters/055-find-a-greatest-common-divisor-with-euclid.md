@@ -1,4 +1,4 @@
-+# Chapter 055 - Find a Greatest Common Divisor with Euclid
+# Chapter 055 - Find a Greatest Common Divisor with Euclid
 
 ## Core idea
 
