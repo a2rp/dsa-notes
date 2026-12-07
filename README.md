@@ -38,6 +38,8 @@ Every chapter has a plain-language explanation, worked examples, practice questi
 
 - [Chapter 016 - Choose a Linked-List Shape](./chapters/016-choose-a-linked-list-shape.md)
 
+- [Chapter 017 - Perform Linked-List Operations](./chapters/017-perform-linked-list-operations.md)
+
 ## Study sequence
 
 1. Build the foundations and learn to trace algorithms.
