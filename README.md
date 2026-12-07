@@ -1,8 +1,8 @@
-# Data Structures and Algorithms Notes
+﻿# Data Structures and Algorithms Notes
 
 Beginner-friendly study notes for understanding how data is organized and how algorithms solve problems. The course builds from arrays and sorting into linked structures, trees, graphs, complexity analysis, and classic problem-solving strategies. Examples and solved coding challenges use modern C++ so each idea can be tested in a real program.
 
-This course contains 67 chapters. Each chapter includes an original explanation, a worked trace, practice with answers, and a solved coding challenge. Examples target C++17 or newer. Work through the chapters in order, trace each example by hand, then compile and modify the code.
+This course contains 76 chapters. Each chapter includes an original explanation, a worked trace, practice with answers, and a solved coding challenge. Examples target C++17 or newer. Work through the chapters in order, trace each example by hand, then compile and modify the code.
 
 ## Chapters
 
@@ -42,13 +42,13 @@ This course contains 67 chapters. Each chapter includes an original explanation,
 - [Chapter 034 - Detect Cycles in a Graph](./chapters/034-detect-cycles-in-a-graph.md)
 - [Chapter 035 - Choose a Shortest-Path Method](./chapters/035-choose-a-shortest-path-method.md)
 - [Chapter 036 - Find Nonnegative Shortest Paths with Dijkstra](./chapters/036-find-nonnegative-shortest-paths-with-dijkstra.md)
-- [Chapter 037 - Handle Negative Edges with Bellman–Ford](./chapters/037-handle-negative-edges-with-bellman-ford.md)
+- [Chapter 037 - Handle Negative Edges with Bellmanâ€“Ford](./chapters/037-handle-negative-edges-with-bellman-ford.md)
 - [Chapter 038 - Connect Every Vertex with a Minimum Spanning Tree](./chapters/038-connect-every-vertex-with-a-minimum-spanning-tree.md)
 - [Chapter 039 - Grow a Minimum Spanning Tree with Prim](./chapters/039-grow-a-minimum-spanning-tree-with-prim.md)
 - [Chapter 040 - Build a Minimum Spanning Tree with Kruskal](./chapters/040-build-a-minimum-spanning-tree-with-kruskal.md)
 - [Chapter 041 - Model Maximum Flow in a Capacity Network](./chapters/041-model-maximum-flow-in-a-capacity-network.md)
-- [Chapter 042 - Augment Flow with Ford–Fulkerson](./chapters/042-augment-flow-with-ford-fulkerson.md)
-- [Chapter 043 - Find Augmenting Paths with Edmonds–Karp](./chapters/043-find-augmenting-paths-with-edmonds-karp.md)
+- [Chapter 042 - Augment Flow with Fordâ€“Fulkerson](./chapters/042-augment-flow-with-ford-fulkerson.md)
+- [Chapter 043 - Find Augmenting Paths with Edmondsâ€“Karp](./chapters/043-find-augmenting-paths-with-edmonds-karp.md)
 - [Chapter 044 - Measure Growth with Time Complexity](./chapters/044-measure-growth-with-time-complexity.md)
 - [Chapter 045 - Analyze Bubble Sort Complexity](./chapters/045-analyze-bubble-sort-complexity.md)
 - [Chapter 046 - Analyze Selection Sort Complexity](./chapters/046-analyze-selection-sort-complexity.md)
@@ -73,6 +73,7 @@ This course contains 67 chapters. Each chapter includes an original explanation,
 - [Chapter 065 - Check Understanding with a Solved DSA Quiz](./chapters/065-check-understanding-with-a-solved-dsa-quiz.md)
 - [Chapter 066 - Follow the DSA Course Syllabus](./chapters/066-follow-the-dsa-course-syllabus.md)
 - [Chapter 067 - Plan a Practical DSA Study Schedule](./chapters/067-plan-a-practical-dsa-study-schedule.md)
+- [Chapter 068 - Prioritize Work with Heaps](./chapters/068-prioritize-work-with-heaps.md)
 
 ## How to study
 
@@ -87,3 +88,4 @@ This course contains 67 chapters. Each chapter includes an original explanation,
 Foundations and arrays -> sorting and searching -> linked lists and containers -> trees -> graphs and graph algorithms -> complexity -> greedy and dynamic programming -> review and a paced study plan.
 
 Complexity describes growth as input size increases; actual runtime also depends on hardware, compiler, and data.
+
