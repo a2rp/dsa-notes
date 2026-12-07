@@ -1,0 +1,20 @@
+# Data Structures and Algorithms Notes
+
+Beginner-friendly study notes for understanding how data is organized and how algorithms solve problems. The course builds from arrays and sorting into linked structures, trees, graphs, complexity analysis, and classic problem-solving strategies. Examples and solved coding challenges use modern C++ so each idea can be tested in a real program.
+
+Every chapter has a plain-language explanation, worked examples, practice questions with answers, and a solved coding challenge. Read in order, trace each example by hand, then compile and modify the code.
+
+## Chapters
+
+- [Chapter 001 - Follow the DSA Learning Roadmap](./chapters/001-follow-the-dsa-learning-roadmap.md)
+
+## Study sequence
+
+1. Build the foundations and learn to trace algorithms.
+2. Study arrays, sorting, and searching.
+3. Move to linked lists, stacks, queues, sets, and maps.
+4. Learn trees and graph representations and algorithms.
+5. Compare time and space costs, then study classic algorithmic strategies.
+6. Review with examples, exercises, and a paced study plan.
+
+All examples are written for C++17 or newer unless stated otherwise. Complexity describes growth as input size increases; actual runtime also depends on hardware, compiler, and data.
