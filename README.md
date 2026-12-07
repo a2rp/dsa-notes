@@ -86,6 +86,8 @@ Every chapter has a plain-language explanation, worked examples, practice questi
 
 - [Chapter 040 - Build a Minimum Spanning Tree with Kruskal](./chapters/040-build-a-minimum-spanning-tree-with-kruskal.md)
 
+- [Chapter 041 - Model Maximum Flow in a Capacity Network](./chapters/041-model-maximum-flow-in-a-capacity-network.md)
+
 ## Study sequence
 
 1. Build the foundations and learn to trace algorithms.
