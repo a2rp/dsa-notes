@@ -76,6 +76,8 @@ Every chapter has a plain-language explanation, worked examples, practice questi
 
 - [Chapter 035 - Choose a Shortest-Path Method](./chapters/035-choose-a-shortest-path-method.md)
 
+- [Chapter 036 - Find Nonnegative Shortest Paths with Dijkstra](./chapters/036-find-nonnegative-shortest-paths-with-dijkstra.md)
+
 ## Study sequence
 
 1. Build the foundations and learn to trace algorithms.
