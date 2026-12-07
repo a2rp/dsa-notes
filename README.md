@@ -82,6 +82,8 @@ Every chapter has a plain-language explanation, worked examples, practice questi
 
 - [Chapter 038 - Connect Every Vertex with a Minimum Spanning Tree](./chapters/038-connect-every-vertex-with-a-minimum-spanning-tree.md)
 
+- [Chapter 039 - Grow a Minimum Spanning Tree with Prim](./chapters/039-grow-a-minimum-spanning-tree-with-prim.md)
+
 ## Study sequence
 
 1. Build the foundations and learn to trace algorithms.
