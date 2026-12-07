@@ -68,6 +68,8 @@ Every chapter has a plain-language explanation, worked examples, practice questi
 
 - [Chapter 031 - Read Graphs as Networks](./chapters/031-read-graphs-as-networks.md)
 
+- [Chapter 032 - Represent a Graph in Code](./chapters/032-represent-a-graph-in-code.md)
+
 ## Study sequence
 
 1. Build the foundations and learn to trace algorithms.
