@@ -28,6 +28,8 @@ Every chapter has a plain-language explanation, worked examples, practice questi
 
 - [Chapter 011 - Merge Sorted Halves with Merge Sort](./chapters/011-merge-sorted-halves-with-merge-sort.md)
 
+- [Chapter 012 - Find a Value with Linear Search](./chapters/012-find-a-value-with-linear-search.md)
+
 ## Study sequence
 
 1. Build the foundations and learn to trace algorithms.
