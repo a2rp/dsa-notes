@@ -122,6 +122,8 @@ Every chapter has a plain-language explanation, worked examples, practice questi
 
 - [Chapter 058 - Choose Items with the 0/1 Knapsack Problem](./chapters/058-choose-items-with-the-0-1-knapsack-problem.md)
 
+- [Chapter 059 - Speed Up Recursion with Memoization](./chapters/059-speed-up-recursion-with-memoization.md)
+
 ## Study sequence
 
 1. Build the foundations and learn to trace algorithms.
