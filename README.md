@@ -32,6 +32,8 @@ Every chapter has a plain-language explanation, worked examples, practice questi
 
 - [Chapter 013 - Search Sorted Data with Binary Search](./chapters/013-search-sorted-data-with-binary-search.md)
 
+- [Chapter 014 - Model Data with Linked Lists](./chapters/014-model-data-with-linked-lists.md)
+
 ## Study sequence
 
 1. Build the foundations and learn to trace algorithms.
