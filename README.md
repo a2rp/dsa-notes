@@ -40,6 +40,8 @@ Every chapter has a plain-language explanation, worked examples, practice questi
 
 - [Chapter 017 - Perform Linked-List Operations](./chapters/017-perform-linked-list-operations.md)
 
+- [Chapter 018 - Use a Stack for Last-In, First-Out Work](./chapters/018-use-a-stack-for-last-in-first-out-work.md)
+
 ## Study sequence
 
 1. Build the foundations and learn to trace algorithms.
