@@ -30,6 +30,8 @@ Every chapter has a plain-language explanation, worked examples, practice questi
 
 - [Chapter 012 - Find a Value with Linear Search](./chapters/012-find-a-value-with-linear-search.md)
 
+- [Chapter 013 - Search Sorted Data with Binary Search](./chapters/013-search-sorted-data-with-binary-search.md)
+
 ## Study sequence
 
 1. Build the foundations and learn to trace algorithms.
