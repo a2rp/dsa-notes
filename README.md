@@ -54,6 +54,8 @@ Every chapter has a plain-language explanation, worked examples, practice questi
 
 - [Chapter 024 - Represent a Binary Tree](./chapters/024-represent-a-binary-tree.md)
 
+- [Chapter 025 - Visit a Tree in Preorder](./chapters/025-visit-a-tree-in-preorder.md)
+
 ## Study sequence
 
 1. Build the foundations and learn to trace algorithms.
