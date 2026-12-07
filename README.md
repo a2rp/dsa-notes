@@ -24,6 +24,8 @@ Every chapter has a plain-language explanation, worked examples, practice questi
 
 - [Chapter 009 - Sort a Small Integer Range with Counting Sort](./chapters/009-sort-a-small-integer-range-with-counting-sort.md)
 
+- [Chapter 010 - Sort Digits with Radix Sort](./chapters/010-sort-digits-with-radix-sort.md)
+
 ## Study sequence
 
 1. Build the foundations and learn to trace algorithms.
