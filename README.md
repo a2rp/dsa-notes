@@ -110,6 +110,8 @@ Every chapter has a plain-language explanation, worked examples, practice questi
 
 - [Chapter 052 - Analyze Linear Search Complexity](./chapters/052-analyze-linear-search-complexity.md)
 
+- [Chapter 053 - Analyze Binary Search Complexity](./chapters/053-analyze-binary-search-complexity.md)
+
 ## Study sequence
 
 1. Build the foundations and learn to trace algorithms.
