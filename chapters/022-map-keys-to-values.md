@@ -12,13 +12,13 @@ A score map can associate IDs with points: scores[42]=95. Iterating std::map vis
 
 Building a std::map count table takes O(n log u), where u is the number of distinct keys.
 
-## Practice — solved
+## Practice - solved
 
 **Question:** Which container has predictable key ordering? Answer: std::map.
 
 **Answer:** The explanation above gives the rule and its edge cases; verify it by tracing the supplied small example.
 
-## Coding challenge — solved
+## Coding challenge - solved
 
 **Task:** Count integers and print counts in ascending key order.
 

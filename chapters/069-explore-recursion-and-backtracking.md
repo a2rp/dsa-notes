@@ -1,4 +1,4 @@
-﻿# Chapter 069 - Explore Recursion and Backtracking
+# Chapter 069 - Explore Recursion and Backtracking
 
 ## Core idea
 
@@ -112,7 +112,7 @@ Plain recursion can compute one answer, such as factorial. Backtracking is a sea
 - Claiming polynomial time when the output itself has exponential size.
 - Ignoring recursion depth limits.
 
-## Exercises — solved
+## Exercises - solved
 
 1. What are the three basic ingredients of a safe recursive function?  
    **Answer:** A base case, progress toward it, and a rule for combining or returning results.
@@ -123,7 +123,7 @@ Plain recursion can compute one answer, such as factorial. Backtracking is a sea
 3. In backtracking, why undo a choice after recursion returns?  
    **Answer:** The same state container is reused to explore a sibling choice. Undoing prevents one branch from contaminating another.
 
-## Coding challenge — solved
+## Coding challenge - solved
 
 **Task:** List every permutation of a vector of distinct integers.
 

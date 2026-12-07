@@ -12,13 +12,13 @@ For n=8, merge levels combine 1-item runs into 2, 4, then 8 items: 3 levels, eac
 
 Θ(n log n) time in all cases; O(n) auxiliary array space and O(log n) call stack.
 
-## Practice — solved
+## Practice - solved
 
 **Question:** What is a common trade-off versus quicksort? Answer: predictable Θ(n log n) time and stability in exchange for O(n) extra array memory.
 
 **Answer:** For n=8, merge levels combine 1-item runs into 2, 4, then 8 items: 3 levels, each processing 8 values.
 
-## Coding challenge — solved
+## Coding challenge - solved
 
 **Task:** Count merge levels for n=16. Answer: log₂16=4 levels.
 

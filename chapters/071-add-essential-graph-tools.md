@@ -1,4 +1,4 @@
-﻿# Chapter 071 - Add Essential Graph Tools
+# Chapter 071 - Add Essential Graph Tools
 
 ## Directed acyclic graphs and topological order
 
@@ -142,7 +142,7 @@ Kosaraju takes O(V + E) time and O(V + E) space. Recursive DFS may need an itera
 
 A bridge is an undirected edge whose removal increases the number of connected components. An articulation point is a vertex whose removal disconnects a component. DFS discovery times and low-link values identify whether a subtree has a back edge reaching above its parent. These are useful for network reliability and are commonly implemented with one DFS traversal in O(V + E).
 
-## Exercises — solved
+## Exercises - solved
 
 1. Can a graph with a directed cycle have a topological ordering?  
    **Answer:** No. The cycle would require each vertex to appear before the next and eventually before itself.
@@ -156,7 +156,7 @@ A bridge is an undirected edge whose removal increases the number of connected c
 4. What makes two vertices members of the same SCC?  
    **Answer:** Each can reach the other by directed paths.
 
-## Coding challenge — solved
+## Coding challenge - solved
 
 **Task:** Given course prerequisite edges prerequisite -> course, return a valid order or an empty vector if a cycle prevents scheduling.
 

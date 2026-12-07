@@ -12,13 +12,13 @@ Sort triangle edges 1,2,5. Add weights 1 and 2; the weight-5 edge would form a c
 
 O(E log E) for sorting; DSU operations are nearly constant amortized.
 
-## Practice — solved
+## Practice - solved
 
 **Question:** What prevents Kruskal from adding a cycle? Answer: it checks whether endpoints are already in the same DSU component.
 
 **Answer:** See the worked trace and the rule above; for graph questions, make edge direction, weights, and connectivity assumptions explicit.
 
-## Coding challenge — solved
+## Coding challenge - solved
 
 **Task:** Return the MST total for an edge list.
 

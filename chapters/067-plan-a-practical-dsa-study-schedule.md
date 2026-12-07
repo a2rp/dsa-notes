@@ -12,13 +12,13 @@ A six-week path: Week 1 foundations/arrays/basic sorts; Week 2 search and linked
 
 Tracking a fixed study list takes O(n) space; the goal is consistent practice, not a speed contest.
 
-## Practice — solved
+## Practice - solved
 
 **Question:** What is more useful than copying a finished implementation? Answer: rebuilding it from a blank file, tracing it, and testing cases that could break its assumptions.
 
 **Answer:** Use the stated precondition and trace; the worked example gives one concrete check. Explain not only what the answer is, but why another tempting choice might fail.
 
-## Coding challenge — solved
+## Coding challenge - solved
 
 **Task:** Implement a small personal progress record that counts completed topics.
 

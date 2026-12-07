@@ -12,13 +12,13 @@ For a symmetric triangle with edge costs AB=2, BC=3, CA=4, the only tour cost is
 
 O((n−1)!·n) time and O(n) extra space; use only for small n.
 
-## Practice — solved
+## Practice - solved
 
 **Question:** Why is brute force unsuitable for 20+ cities? Answer: the number of tours grows on the order of (n−1)!/2 for symmetric distances.
 
 **Answer:** The answer follows from the state or invariant described above. Test the boundary values and make the assumptions explicit before generalizing the result.
 
-## Coding challenge — solved
+## Coding challenge - solved
 
 **Task:** Compute the shortest tour by permutation for a tiny distance matrix.
 

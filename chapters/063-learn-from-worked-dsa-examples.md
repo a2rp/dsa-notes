@@ -12,13 +12,13 @@ Array [2,7,4]: linear search for 4 examines indexes 0,1,2; insertion of 5 at ind
 
 Expected O(n) time and O(n) extra space.
 
-## Practice — solved
+## Practice - solved
 
 **Question:** Why document neighbor order in a traversal trace? Answer: different adjacency orders can produce different valid BFS/DFS visitation sequences.
 
 **Answer:** Use the stated precondition and trace; the worked example gives one concrete check. Explain not only what the answer is, but why another tempting choice might fail.
 
-## Coding challenge — solved
+## Coding challenge - solved
 
 **Task:** Implement a stable unique pass that keeps the first occurrence of each value.
 

@@ -12,13 +12,13 @@ For root 8, left 3, right 10, inorder is 3, 8, 10.
 
 O(n) time, O(h) recursion stack.
 
-## Practice — solved
+## Practice - solved
 
 **Question:** Why does BST inorder produce sorted values? Answer: every left subtree is smaller than its node and every right subtree is larger, recursively.
 
 **Answer:** The rule and trace above show the result. State the shape or input assumptions when explaining tree complexity; height, not just node count, controls many operations.
 
-## Coding challenge — solved
+## Coding challenge - solved
 
 **Task:** Print a binary tree in inorder.
 

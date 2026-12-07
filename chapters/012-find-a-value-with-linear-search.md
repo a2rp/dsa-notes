@@ -12,11 +12,11 @@ Search 9 in [4,9,1,9]: compare 4, then 9; first match is index 1.
 
 Best O(1), worst O(n) time, O(1) extra space.
 
-## Practice — solved
+## Practice - solved
 
 **Question:** What is the worst-case number of comparisons in n items? Answer: n, so worst-case time is O(n).
 
-## Coding challenge — solved
+## Coding challenge - solved
 
 **Task:** Return the first index of a target, or -1 if absent.
 

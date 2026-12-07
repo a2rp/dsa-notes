@@ -12,11 +12,11 @@ Selection sort keeps a sorted prefix. At position i, scan the unsorted suffix fo
 
 Θ(n²) comparisons, O(n) swaps, O(1) extra space.
 
-## Practice — solved
+## Practice - solved
 
 **Question:** Does an already-sorted input make selection sort O(n)? Answer: no; it still scans each remaining suffix, so comparisons remain Θ(n²).
 
-## Coding challenge — solved
+## Coding challenge - solved
 
 **Task:** Sort an integer vector ascending by selecting the smallest remaining item.
 

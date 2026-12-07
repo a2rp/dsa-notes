@@ -1,4 +1,4 @@
-﻿# Chapter 074 - Answer Range Queries with Fenwick and Segment Trees
+# Chapter 074 - Answer Range Queries with Fenwick and Segment Trees
 
 ## Why range-query structures exist
 
@@ -93,7 +93,7 @@ For immutable data and idempotent operations such as minimum or maximum, a spars
 
 For values [2, 1, 5, 3], the sum of indices 1 through 3 is 9. A point update changing index 2 from 5 to 7 changes that range sum to 11. A Fenwick or segment tree updates only O(log n) internal summaries rather than rebuilding all prefix sums.
 
-## Exercises — solved
+## Exercises - solved
 
 1. What does Fenwick add(4, 3) mean?  
    **Answer:** Add 3 to the value at one-based position 4 and update the internal partial sums that include that position.
@@ -104,7 +104,7 @@ For values [2, 1, 5, 3], the sum of indices 1 through 3 is 9. A point update cha
 3. Why does a sum segment tree return 0 for a disjoint interval?  
    **Answer:** Zero is the identity for addition: adding it does not change a partial sum.
 
-## Coding challenge — solved
+## Coding challenge - solved
 
 **Task:** Maintain point updates and answer inclusive range-sum queries.
 

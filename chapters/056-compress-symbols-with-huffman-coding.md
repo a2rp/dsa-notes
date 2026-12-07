@@ -12,13 +12,13 @@ Frequencies A:5, B:2, C:1, D:1. Combine C+D=2, then with B=4, then with A=5; fre
 
 With a min-heap, tree construction is O(k log k) for k symbols; outputting codes is O(k) nodes plus total code length.
 
-## Practice — solved
+## Practice - solved
 
 **Question:** Why is prefix-free useful? Answer: a bit stream can be decoded left-to-right without separators.
 
 **Answer:** The answer follows from the state or invariant described above. Test the boundary values and make the assumptions explicit before generalizing the result.
 
-## Coding challenge — solved
+## Coding challenge - solved
 
 **Task:** Build a Huffman tree and output each leaf's code.
 

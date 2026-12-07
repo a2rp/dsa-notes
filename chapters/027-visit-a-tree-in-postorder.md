@@ -12,13 +12,13 @@ For root 8 with children 3 and 10, postorder is 3, 10, 8.
 
 O(n) time, O(h) recursion stack.
 
-## Practice — solved
+## Practice - solved
 
 **Question:** Which traversal visits a parent after both children? Answer: postorder.
 
 **Answer:** The rule and trace above show the result. State the shape or input assumptions when explaining tree complexity; height, not just node count, controls many operations.
 
-## Coding challenge — solved
+## Coding challenge - solved
 
 **Task:** Print a binary tree in postorder.
 

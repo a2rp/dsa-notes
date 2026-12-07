@@ -12,13 +12,13 @@ enqueue A, B, C → dequeue gives A; queue now starts at B.
 
 Enqueue and dequeue are O(1) for std::queue's usual underlying container; storing n waiting items is O(n).
 
-## Practice — solved
+## Practice - solved
 
 **Question:** A customer joins after A and B. Who is served first? Answer: A.
 
 **Answer:** The explanation above gives the rule and its edge cases; verify it by tracing the supplied small example.
 
-## Coding challenge — solved
+## Coding challenge - solved
 
 **Task:** Simulate a queue and safely drain it.
 

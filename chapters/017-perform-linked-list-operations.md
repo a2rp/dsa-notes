@@ -12,13 +12,13 @@ For head→5→9, prepend 2 by linking 2 to old head. Delete 5 by changing 2.nex
 
 Search is O(n); prepend is O(1); smart-pointer destruction recursively releases the chain.
 
-## Practice — solved
+## Practice - solved
 
 **Question:** After deleting the only node, what must head become? Answer: nullptr (and tail too, if maintained).
 
 **Answer:** The explanation above gives the rule and its edge cases; verify it by tracing the supplied small example.
 
-## Coding challenge — solved
+## Coding challenge - solved
 
 **Task:** Implement push-front, search, and safe cleanup.
 

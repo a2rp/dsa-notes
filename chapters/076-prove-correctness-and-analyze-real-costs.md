@@ -1,4 +1,4 @@
-﻿# Chapter 076 - Prove Correctness and Analyze Real Costs
+# Chapter 076 - Prove Correctness and Analyze Real Costs
 
 ## Time and space complexity
 
@@ -54,7 +54,7 @@ A lower bound describes work any algorithm in a model must perform. Comparison s
 
 Use constraints to select a method: n around 10^5 often rules out quadratic work; memory limits may rule out a large DP table; sorted input may make binary search or two pointers possible.
 
-## Exercises — solved
+## Exercises - solved
 
 1. What is the auxiliary space of recursive DFS on a path of n vertices?  
    **Answer:** O(n) call-stack space in the worst case, in addition to the graph representation.
@@ -68,7 +68,7 @@ Use constraints to select a method: n around 10^5 often rules out quadratic work
 4. Is testing five examples a correctness proof?  
    **Answer:** No. Tests can reveal bugs, but a proof needs a general argument such as an invariant or induction.
 
-## Coding challenge — solved
+## Coding challenge - solved
 
 **Task:** State and prove the correctness of iterative binary search on a sorted ascending vector.
 

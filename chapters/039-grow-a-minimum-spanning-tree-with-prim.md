@@ -12,13 +12,13 @@ For A-B=1, B-C=2, A-C=5, start A: choose A-B, then B-C; total 3.
 
 O(E log V) time with adjacency lists and a binary heap.
 
-## Practice — solved
+## Practice - solved
 
 **Question:** Does Prim need a source-to-destination target? Answer: no; it builds a spanning tree over the component.
 
 **Answer:** See the worked trace and the rule above; for graph questions, make edge direction, weights, and connectivity assumptions explicit.
 
-## Coding challenge — solved
+## Coding challenge - solved
 
 **Task:** Compute MST total weight using a priority queue from vertex 0.
 

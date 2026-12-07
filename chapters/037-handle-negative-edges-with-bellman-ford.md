@@ -12,13 +12,13 @@ With edges 0→1(4), 0→2(5), 2→1(-3), two passes produce dist[1]=2.
 
 O(VE) time and O(V) distance space.
 
-## Practice — solved
+## Practice - solved
 
 **Question:** How many full relaxation passes are sufficient without a reachable negative cycle? Answer: V−1.
 
 **Answer:** See the worked trace and the rule above; for graph questions, make edge direction, weights, and connectivity assumptions explicit.
 
-## Coding challenge — solved
+## Coding challenge - solved
 
 **Task:** Return distances and report a reachable negative cycle.
 

@@ -12,13 +12,13 @@ A million sorted items need at most about 20 halvings because 2²⁰ is over one
 
 O(log n) time; O(1) auxiliary space iteratively.
 
-## Practice — solved
+## Practice - solved
 
 **Question:** If sorting costs O(n log n) but a single lookup is needed, is sorting always worthwhile? Answer: no; compare sort-plus-query cost with one O(n) scan.
 
 **Answer:** A million sorted items need at most about 20 halvings because 2²⁰ is over one million.
 
-## Coding challenge — solved
+## Coding challenge - solved
 
 **Task:** Estimate binary-search rounds for 1,024 items. Answer: at most about 10 halvings (log₂1024=10).
 

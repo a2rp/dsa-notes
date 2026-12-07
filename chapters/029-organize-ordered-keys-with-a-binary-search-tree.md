@@ -12,13 +12,13 @@ Insert 8, 3, 10, 1. Search 10 compares 8 (go right), then finds 10. Inorder prin
 
 O(h) per search/insert; recursive insertion uses O(h) stack.
 
-## Practice — solved
+## Practice - solved
 
 **Question:** Can an ordinary BST guarantee O(log n) search regardless of insertion order? Answer: no; sorted input can create a height-n chain.
 
 **Answer:** The rule and trace above show the result. State the shape or input assumptions when explaining tree complexity; height, not just node count, controls many operations.
 
-## Coding challenge — solved
+## Coding challenge - solved
 
 **Task:** Search an integer key in a BST.
 

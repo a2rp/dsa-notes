@@ -12,13 +12,13 @@ head → 12 → 7 → 19 → null. To find 19, follow two next links. To prepend
 
 Counting takes O(n) time and O(1) extra space; each link is followed once.
 
-## Practice — solved
+## Practice - solved
 
 **Question:** Why can a singly linked list not move directly to item 500? Answer: nodes only know the next address, so traversal starts at head and follows links one by one.
 
 **Answer:** The explanation above gives the rule and its edge cases; verify it by tracing the supplied small example.
 
-## Coding challenge — solved
+## Coding challenge - solved
 
 **Task:** Create a list from values and count its nodes.
 

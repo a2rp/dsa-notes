@@ -12,13 +12,13 @@ Fibonacci table: dp[0]=0, dp[1]=1; then dp[i]=dp[i-1]+dp[i-2], producing 0,1,1,2
 
 O(n) time and O(1) extra space using rolling values.
 
-## Practice — solved
+## Practice - solved
 
 **Question:** How is tabulation different from memoization? Answer: tabulation fills states iteratively; memoization computes them recursively on demand and caches results.
 
 **Answer:** The answer follows from the state or invariant described above. Test the boundary values and make the assumptions explicit before generalizing the result.
 
-## Coding challenge — solved
+## Coding challenge - solved
 
 **Task:** Compute nth Fibonacci iteratively.
 

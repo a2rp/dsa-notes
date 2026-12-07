@@ -12,13 +12,13 @@ For root 8, left 3, right 10, preorder is 8, 3, 10.
 
 O(n) time, O(h) recursion stack.
 
-## Practice — solved
+## Practice - solved
 
 **Question:** What is the first visited node in preorder? Answer: the root.
 
 **Answer:** The rule and trace above show the result. State the shape or input assumptions when explaining tree complexity; height, not just node count, controls many operations.
 
-## Coding challenge — solved
+## Coding challenge - solved
 
 **Task:** Print a binary tree in preorder.
 

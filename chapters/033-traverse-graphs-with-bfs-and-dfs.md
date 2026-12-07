@@ -12,13 +12,13 @@ From 0 with edges 0–1, 0–2, 1–3: BFS order may be 0,1,2,3; DFS order depen
 
 O(V+E) time and O(V) auxiliary space for adjacency lists.
 
-## Practice — solved
+## Practice - solved
 
 **Question:** Which traversal gives shortest paths in an unweighted graph? Answer: BFS.
 
 **Answer:** See the worked trace and the rule above; for graph questions, make edge direction, weights, and connectivity assumptions explicit.
 
-## Coding challenge — solved
+## Coding challenge - solved
 
 **Task:** Return BFS visitation order from a start vertex.
 

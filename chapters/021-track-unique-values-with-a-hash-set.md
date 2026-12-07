@@ -12,13 +12,13 @@ Insert 4, 2, 4 into a set: the stored values are {2,4} in std::set, with the rep
 
 Expected O(n) time and O(n) space with hashing.
 
-## Practice — solved
+## Practice - solved
 
 **Question:** Choose unordered_set or set when values must print in sorted order. Answer: std::set.
 
 **Answer:** The explanation above gives the rule and its edge cases; verify it by tracing the supplied small example.
 
-## Coding challenge — solved
+## Coding challenge - solved
 
 **Task:** Remove duplicate integers while retaining first-seen order.
 

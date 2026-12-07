@@ -12,13 +12,13 @@ A road network can use vertices for places and weighted undirected edges for tra
 
 A structural description; algorithm cost depends on representation, often O(V+E) for adjacency-list traversal.
 
-## Practice — solved
+## Practice - solved
 
 **Question:** Does an undirected edge (A,B) represent one direction? Answer: no; it can be traversed both ways.
 
 **Answer:** See the worked trace and the rule above; for graph questions, make edge direction, weights, and connectivity assumptions explicit.
 
-## Coding challenge — solved
+## Coding challenge - solved
 
 **Task:** For a graph with 5 vertices and 4 edges forming a chain, how many connected components are there? Answer: one.
 

@@ -12,13 +12,13 @@ Intervals [1,3], [2,5], [3,4], [4,6]: choose [1,3], skip [2,5], then [3,4], then
 
 O(n log n) time due to sorting and O(n) storage for the copied input.
 
-## Practice — solved
+## Practice - solved
 
 **Question:** Does trying a plausible greedy rule prove it works? Answer: no; provide a proof or find a counterexample.
 
 **Answer:** Use the stated precondition and trace; the worked example gives one concrete check. Explain not only what the answer is, but why another tempting choice might fail.
 
-## Coding challenge — solved
+## Coding challenge - solved
 
 **Task:** Select the maximum number of non-overlapping intervals.
 

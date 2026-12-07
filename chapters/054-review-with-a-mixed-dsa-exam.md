@@ -12,13 +12,13 @@ Question: can binary search be used on [3,1,4]? Not safely, because the vector i
 
 O(n) time and O(1) extra space.
 
-## Practice — solved
+## Practice - solved
 
 **Question:** A connected unweighted graph needs fewest edges from one source. Answer: BFS, O(V+E) with adjacency lists.
 
 **Answer:** The answer follows from the state or invariant described above. Test the boundary values and make the assumptions explicit before generalizing the result.
 
-## Coding challenge — solved
+## Coding challenge - solved
 
 **Task:** Write a verifier that checks whether a vector is nondecreasing.
 

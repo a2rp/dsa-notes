@@ -12,13 +12,13 @@ Edges 0→1(4), 0→2(1), 2→1(2): settle 0, then 2; improve dist[1] from 4 to 
 
 With a binary heap, O((V+E) log V) time and O(V+E) graph/queue space.
 
-## Practice — solved
+## Practice - solved
 
 **Question:** Why does Dijkstra fail with negative edges? Answer: a later route can reduce a vertex already treated as final.
 
 **Answer:** See the worked trace and the rule above; for graph questions, make edge direction, weights, and connectivity assumptions explicit.
 
-## Coding challenge — solved
+## Coding challenge - solved
 
 **Task:** Compute distances from source 0 in a weighted directed graph.
 

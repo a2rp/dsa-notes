@@ -12,13 +12,13 @@ push A, push B, push C → top is C; pop removes C; next top is B.
 
 Each character is pushed and popped once: O(n) time and O(n) space.
 
-## Practice — solved
+## Practice - solved
 
 **Question:** Which item is removed first after pushing 4, 8, 1? Answer: 1.
 
 **Answer:** The explanation above gives the rule and its edge cases; verify it by tracing the supplied small example.
 
-## Coding challenge — solved
+## Coding challenge - solved
 
 **Task:** Reverse a word with a stack.
 

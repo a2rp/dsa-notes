@@ -12,13 +12,13 @@ Maximum subarray: at each index, bestEndingHere=max(value, bestEndingHere+value)
 
 O(n) time and O(1) space for Kadane's one-dimensional DP.
 
-## Practice — solved
+## Practice - solved
 
 **Question:** When is DP a likely fit? Answer: when many recursive subproblems repeat and an optimal answer can be composed from optimal smaller answers.
 
 **Answer:** Use the stated precondition and trace; the worked example gives one concrete check. Explain not only what the answer is, but why another tempting choice might fail.
 
-## Coding challenge — solved
+## Coding challenge - solved
 
 **Task:** Find the maximum sum of a non-empty contiguous subarray.
 

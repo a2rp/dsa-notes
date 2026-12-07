@@ -12,11 +12,11 @@ To sum [3, 5, 2], start total=0; after each value totals are 3, 8, 10. The invar
 
 O(n) time and O(1) extra space.
 
-## Practice — solved
+## Practice - solved
 
 **Question:** How many additions are performed for n values? Answer: n additions, so the loop is O(n); total uses constant extra memory, O(1).
 
-## Coding challenge — solved
+## Coding challenge - solved
 
 **Task:** Compute the sum of an integer vector, returning zero for an empty vector.
 

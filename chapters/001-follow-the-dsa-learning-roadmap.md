@@ -45,13 +45,13 @@ int main() {
 
 If a task repeatedly asks “is this ID present?” and order does not matter, a hash set is a natural candidate. If the task needs the smallest ID first, an ordered set or a min-heap better expresses that need. Start from required operations rather than picking a structure by habit.
 
-## Practice questions — solved
+## Practice questions - solved
 
 1. **What are the two parts of DSA?** A data structure organizes data; an algorithm is a finite procedure that transforms input into the desired output.
 2. **Why write constraints down?** They reveal edge cases and input sizes, which affect both correctness and which complexity is practical.
 3. **A program uses one loop over `n` values and a few variables. What are its extra time and space costs?** Usually `O(n)` time and `O(1)` auxiliary space.
 
-## Coding challenge — solved: score summary
+## Coding challenge - solved: score summary
 
 Return both the smallest and largest value. Empty input is rejected explicitly.
 

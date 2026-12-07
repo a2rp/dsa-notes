@@ -12,11 +12,11 @@ For [170, 45, 75, 90], ones pass groups 0/5, tens pass orders 4/7/9, hundreds pa
 
 O(d(n+10)) time and O(n+10) extra space.
 
-## Practice — solved
+## Practice - solved
 
 **Question:** Why must each digit pass be stable? Answer: equal current digits must retain their previous lower-digit order.
 
-## Coding challenge — solved
+## Coding challenge - solved
 
 **Task:** Implement decimal LSD radix sort for nonnegative integers.
 

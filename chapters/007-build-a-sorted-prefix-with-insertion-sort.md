@@ -12,11 +12,11 @@ Insertion sort grows a sorted prefix one item at a time. Save the next key, shif
 
 Best O(n); average/worst Θ(n²); O(1) extra space.
 
-## Practice — solved
+## Practice - solved
 
 **Question:** How many shifts can reverse-sorted input require? About n(n−1)/2, so the worst case is Θ(n²).
 
-## Coding challenge — solved
+## Coding challenge - solved
 
 **Task:** Implement insertion sort and preserve the order of equal values.
 

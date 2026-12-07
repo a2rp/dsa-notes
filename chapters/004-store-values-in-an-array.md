@@ -12,11 +12,11 @@ For [14, 8, 21, 5], indexes are 0..3. Inserting 10 at index 1 shifts 8, 21, and 
 
 O(n) time and O(n) output space.
 
-## Practice — solved
+## Practice - solved
 
 **Question:** What is the last valid index of a vector of size 7? Answer: 6, because indexes run from 0 through size-1.
 
-## Coding challenge — solved
+## Coding challenge - solved
 
 **Task:** Return a reversed copy without modifying the input.
 

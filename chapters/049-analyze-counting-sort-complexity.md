@@ -12,13 +12,13 @@ With n=6 values in range 0..9, count storage has k=10 cells; work is proportiona
 
 O(n+k) time and O(k) space in this reconstruction version.
 
-## Practice — solved
+## Practice - solved
 
 **Question:** Why is O(n+k) not always better than O(n log n)? Answer: k can be much larger than n.
 
 **Answer:** With n=6 values in range 0..9, count storage has k=10 cells; work is proportional to roughly 16, not all value pairs.
 
-## Coding challenge — solved
+## Coding challenge - solved
 
 **Task:** Estimate work when n=100 and k=1,000,000. Answer: range initialization dominates; O(n+k) is about a million-scale operation count.
 

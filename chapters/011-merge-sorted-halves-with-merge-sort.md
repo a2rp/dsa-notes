@@ -12,11 +12,11 @@ Merge sort divides the range into halves, sorts each half, then merges them into
 
 Θ(n log n) time and O(n) auxiliary space.
 
-## Practice — solved
+## Practice - solved
 
 **Question:** Why is merge sort useful for linked lists and external sorting? Answer: merging is sequential and predictable, and it does not require random access.
 
-## Coding challenge — solved
+## Coding challenge - solved
 
 **Task:** Implement stable merge sort for a vector of integers.
 

@@ -12,13 +12,13 @@ BFS explores residual neighbors level by level; when sink is reached, walk paren
 
 O(VE²) time and O(V²) space for a capacity matrix; adjacency lists can reduce graph storage.
 
-## Practice — solved
+## Practice - solved
 
 **Question:** What distinguishes Edmonds–Karp from basic Ford–Fulkerson? Answer: it uses BFS for every augmenting path.
 
 **Answer:** See the worked trace and the rule above; for graph questions, make edge direction, weights, and connectivity assumptions explicit.
 
-## Coding challenge — solved
+## Coding challenge - solved
 
 **Task:** Use BFS-based paths to compute maximum flow.
 

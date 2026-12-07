@@ -1,4 +1,4 @@
-﻿# Chapter 073 - Search Text with Tries and String Algorithms
+# Chapter 073 - Search Text with Tries and String Algorithms
 
 ## Trie: store shared prefixes
 
@@ -108,7 +108,7 @@ A basic polynomial rolling hash uses a base and a modulus. Production implementa
 
 C++ std::string indexes bytes. For multi-byte UTF-8 text, one visible character may occupy multiple bytes; Unicode-aware algorithms must decode code points or grapheme clusters first.
 
-## Exercises — solved
+## Exercises - solved
 
 1. If the trie contains "star", is "sta" a word?  
    **Answer:** No, unless its terminal marker was set. It may still be a valid prefix.
@@ -119,7 +119,7 @@ C++ std::string indexes bytes. For multi-byte UTF-8 text, one visible character 
 3. Can equal hashes prove two strings are equal?  
    **Answer:** No. A collision can produce equal hashes for different strings. Compare the actual strings when exact equality is required.
 
-## Coding challenge — solved
+## Coding challenge - solved
 
 **Task:** Find all positions where a pattern occurs in a text, including overlapping occurrences.
 

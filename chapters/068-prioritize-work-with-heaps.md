@@ -1,4 +1,4 @@
-﻿# Chapter 068 - Prioritize Work with Heaps
+# Chapter 068 - Prioritize Work with Heaps
 
 ## What you will learn
 
@@ -142,7 +142,7 @@ int main() {
 - Forgetting duplicates are allowed.
 - Assuming repeated insertion is the same cost as bottom-up heap construction: repeated insertion is O(n log n), while bottom-up construction is O(n).
 
-## Exercises — solved
+## Exercises - solved
 
 1. A max-heap array is [20, 12, 18, 4, 7, 9]. What is guaranteed?  
    **Answer:** 20 is at the root and each parent is at least its children. The other elements are not globally sorted.
@@ -153,7 +153,7 @@ int main() {
 3. When is a min-heap appropriate?  
    **Answer:** When the smallest pending item must be selected quickly, such as the next event by timestamp.
 
-## Coding challenge — solved
+## Coding challenge - solved
 
 **Task:** Return the k largest values in descending order without sorting all input.
 

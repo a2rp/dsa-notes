@@ -12,13 +12,13 @@ For s→a capacity 3, a→t capacity 2, maximum flow is at most 2 because the se
 
 Residual-network methods repeat augmentations; runtime depends on path-selection strategy and capacity model.
 
-## Practice — solved
+## Practice - solved
 
 **Question:** Can intermediate vertices create or destroy flow? Answer: no; incoming flow must equal outgoing flow.
 
 **Answer:** See the worked trace and the rule above; for graph questions, make edge direction, weights, and connectivity assumptions explicit.
 
-## Coding challenge — solved
+## Coding challenge - solved
 
 **Task:** Find the bottleneck of a path whose residual capacities are 7, 3, and 5. Answer: 3.
 

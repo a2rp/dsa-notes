@@ -12,13 +12,13 @@ For n=5 it compares 4+3+2+1=10 pairs of positions, independent of value order.
 
 Θ(n²) time in best/average/worst cases; O(1) extra space.
 
-## Practice — solved
+## Practice - solved
 
 **Question:** Which simple sort can minimize writes among these comparison sorts? Answer: selection sort, since it makes O(n) swaps.
 
 **Answer:** For n=5 it compares 4+3+2+1=10 pairs of positions, independent of value order.
 
-## Coding challenge — solved
+## Coding challenge - solved
 
 **Task:** Calculate the number of comparison passes for n items.
 

@@ -12,13 +12,13 @@ Root 10 with left 6 and right 15 represents three nodes. A null child means that
 
 O(n) time and O(h) stack space.
 
-## Practice — solved
+## Practice - solved
 
 **Question:** What is the maximum number of children per node in a binary tree? Answer: two.
 
 **Answer:** The rule and trace above show the result. State the shape or input assumptions when explaining tree complexity; height, not just node count, controls many operations.
 
-## Coding challenge — solved
+## Coding challenge - solved
 
 **Task:** Compute the sum of all nodes in a binary tree.
 

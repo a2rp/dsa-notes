@@ -12,13 +12,13 @@ For n=1,000, n steps are about 1,000; n² steps are about 1,000,000. A log₂ n 
 
 The scan is O(n) time and O(1) auxiliary space.
 
-## Practice — solved
+## Practice - solved
 
 **Question:** Which grows slower for large n: n log n or n²? Answer: n log n.
 
 **Answer:** For n=1,000, n steps are about 1,000; n² steps are about 1,000,000. A log₂ n search needs about 10 halvings.
 
-## Coding challenge — solved
+## Coding challenge - solved
 
 **Task:** Implement a linear scan and state its time and auxiliary space.
 

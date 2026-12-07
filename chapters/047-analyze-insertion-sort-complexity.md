@@ -12,13 +12,13 @@ For [1,2,3,4], 3 keys are inserted with no shifts. For [4,3,2,1], shifts total 1
 
 Best Θ(n), average/worst Θ(n²); O(1) extra space.
 
-## Practice — solved
+## Practice - solved
 
 **Question:** Why is insertion sort useful inside hybrid sorting algorithms? Answer: its low overhead is efficient on small, nearly sorted partitions.
 
 **Answer:** For [1,2,3,4], 3 keys are inserted with no shifts. For [4,3,2,1], shifts total 1+2+3=6.
 
-## Coding challenge — solved
+## Coding challenge - solved
 
 **Task:** Count shifts needed by insertion sort.
 

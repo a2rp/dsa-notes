@@ -1,4 +1,4 @@
-﻿# Chapter 070 - Solve Array Problems with Reusable Patterns
+# Chapter 070 - Solve Array Problems with Reusable Patterns
 
 ## Why patterns help
 
@@ -124,7 +124,7 @@ Each index enters and leaves the deque at most once, so time is O(n).
 - Next/previous greater or smaller element: monotonic stack.
 - Maximum/minimum for every fixed-size window: monotonic deque.
 
-## Exercises — solved
+## Exercises - solved
 
 1. For [3, 5, -2, 4], what is the sum from index 1 to index 3 inclusive using prefix sums?  
    **Answer:** Half-open range [1, 4): prefix[4] - prefix[1] = 10 - 3 = 7.
@@ -135,7 +135,7 @@ Each index enters and leaves the deque at most once, so time is O(n).
 3. Can the simple longest-window code be used unchanged when values may be negative?  
    **Answer:** No. Removing a negative left value can increase the sum, so the shrink condition no longer preserves the required monotonic behavior.
 
-## Coding challenge — solved
+## Coding challenge - solved
 
 **Task:** Given a vector and window size k, return the maximum of each contiguous window.
 

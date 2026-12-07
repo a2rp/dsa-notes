@@ -12,13 +12,13 @@ Naive Fibonacci recomputes fib(3) multiple times. A cache stores fib(3) once, so
 
 O(n) time and O(n) memo plus recursion stack for Fibonacci.
 
-## Practice — solved
+## Practice - solved
 
 **Question:** What belongs in the memoization key? Answer: every parameter that can change the subproblem's answer.
 
 **Answer:** The answer follows from the state or invariant described above. Test the boundary values and make the assumptions explicit before generalizing the result.
 
-## Coding challenge — solved
+## Coding challenge - solved
 
 **Task:** Compute Fibonacci with a memo table.
 

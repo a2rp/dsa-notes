@@ -12,11 +12,11 @@ Search 7 in [1,3,5,7,9,11]: middle index 2 has 5, discard left half; next middle
 
 O(log n) time and O(1) extra space.
 
-## Practice — solved
+## Practice - solved
 
 **Question:** How many elements remain after k halvings? About n/2^k; after O(log n) steps the interval is empty or one item.
 
-## Coding challenge — solved
+## Coding challenge - solved
 
 **Task:** Return any matching index in a sorted vector, or -1.
 

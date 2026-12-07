@@ -12,11 +12,11 @@ For [8, 3, 5, 1, 7] with last value 7 as pivot, partition places values ≤7 bef
 
 Average O(n log n), worst O(n²); recursion uses average O(log n), worst O(n) stack.
 
-## Practice — solved
+## Practice - solved
 
 **Question:** Why can quicksort become quadratic? Answer: when each pivot leaves one partition empty and the other with n−1 values, the work is n+(n−1)+... .
 
-## Coding challenge — solved
+## Coding challenge - solved
 
 **Task:** Write a small Lomuto-partition quicksort for educational integer examples.
 

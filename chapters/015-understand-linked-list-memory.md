@@ -12,13 +12,13 @@ If node A stores next=&B, A remains connected only while B is alive. Deleting B 
 
 Building and traversing n nodes is O(n); the chain uses O(n) node storage.
 
-## Practice — solved
+## Practice - solved
 
 **Question:** What is a dangling pointer? Answer: a pointer that still refers to an object whose lifetime has ended.
 
 **Answer:** The explanation above gives the rule and its edge cases; verify it by tracing the supplied small example.
 
-## Coding challenge — solved
+## Coding challenge - solved
 
 **Task:** Use unique ownership for a two-node chain and print both values.
 

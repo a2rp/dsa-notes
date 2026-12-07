@@ -12,13 +12,13 @@ Residual path capacities 4, 2, 7: augment 2; subtract 2 from forward edges and a
 
 For integer capacities, DFS Ford–Fulkerson is O(E·F) in a common bound, where F is max flow; arbitrary real capacities need care.
 
-## Practice — solved
+## Practice - solved
 
 **Question:** Why add reverse residual capacity? Answer: it lets later paths reroute or cancel part of an earlier decision.
 
 **Answer:** See the worked trace and the rule above; for graph questions, make edge direction, weights, and connectivity assumptions explicit.
 
-## Coding challenge — solved
+## Coding challenge - solved
 
 **Task:** Implement DFS-based augmentation on a small capacity matrix.
 

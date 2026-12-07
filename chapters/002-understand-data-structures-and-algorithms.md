@@ -12,11 +12,11 @@ For checking whether a list contains a target, scan left to right and stop on a 
 
 O(n) worst-case time and O(1) extra space.
 
-## Practice — solved
+## Practice - solved
 
 **Question:** When does an array suit a task better than a linked list? Answer: when frequent indexed reads and compact contiguous storage matter; arrays support O(1) indexing, while inserting in the middle may require shifting.
 
-## Coding challenge — solved
+## Coding challenge - solved
 
 **Task:** Implement membership search and report true when a target occurs.
 

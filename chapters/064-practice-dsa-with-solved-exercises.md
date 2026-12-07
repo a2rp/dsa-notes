@@ -12,13 +12,13 @@ Use these exercises to connect concepts. Every answer states the relevant precon
 
 Expected O(n) time and O(n) extra space; test duplicates such as target 6 with [3,3].
 
-## Practice — solved
+## Practice - solved
 
 **Question:** How should a learner check an algorithm answer? Answer: use a tiny trace, include boundary/duplicate cases, and verify the stated complexity.
 
 **Answer:** Use the stated precondition and trace; the worked example gives one concrete check. Explain not only what the answer is, but why another tempting choice might fail.
 
-## Coding challenge — solved
+## Coding challenge - solved
 
 **Task:** Solve the two-sum existence problem with a hash set.
 

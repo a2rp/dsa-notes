@@ -12,13 +12,13 @@ A balanced split of 16 values has about 4 levels; a chain split has about 16 lev
 
 Average O(n log n), worst O(n²); average stack O(log n), worst O(n).
 
-## Practice — solved
+## Practice - solved
 
 **Question:** What controls quicksort's recursion depth? Answer: how balanced the pivot partitions are.
 
 **Answer:** A balanced split of 16 values has about 4 levels; a chain split has about 16 levels.
 
-## Coding challenge — solved
+## Coding challenge - solved
 
 **Task:** Show the recursive partition structure for balanced input sizes.
 

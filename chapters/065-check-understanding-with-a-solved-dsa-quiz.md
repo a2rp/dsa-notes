@@ -12,13 +12,13 @@ Answer these review questions before moving on. The answers are included so the 
 
 O(q) time and O(q) storage for q answers; the score alone can use O(1) extra space.
 
-## Practice — solved
+## Practice - solved
 
 **Question:** What is the key condition for Dijkstra? Answer: edge weights must be nonnegative.
 
 **Answer:** Use the stated precondition and trace; the worked example gives one concrete check. Explain not only what the answer is, but why another tempting choice might fail.
 
-## Coding challenge — solved
+## Coding challenge - solved
 
 **Task:** Write a small quiz checker for a chosen answer key.
 

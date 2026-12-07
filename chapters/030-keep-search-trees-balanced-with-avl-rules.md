@@ -12,13 +12,13 @@ Insert 30, 20, 10: node 30 becomes left-heavy (LL). A right rotation makes 20 ro
 
 AVL operations are O(log n) because height remains O(log n); a single rotation is O(1).
 
-## Practice — solved
+## Practice - solved
 
 **Question:** What balance factors are allowed at an AVL node? Answer: −1, 0, or +1.
 
 **Answer:** The rule and trace above show the result. State the shape or input assumptions when explaining tree complexity; height, not just node count, controls many operations.
 
-## Coding challenge — solved
+## Coding challenge - solved
 
 **Task:** Implement a right rotation, the primitive for the LL case.
 

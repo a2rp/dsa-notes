@@ -12,13 +12,13 @@ For n=5, unoptimized comparisons are 4+3+2+1=10. Reversing the input triggers ma
 
 Worst/average Θ(n²); best Θ(n) with early exit; extra space O(1).
 
-## Practice — solved
+## Practice - solved
 
 **Question:** What is the optimized best case? Answer: O(n), one pass checks that no swap is needed.
 
 **Answer:** For n=5, unoptimized comparisons are 4+3+2+1=10. Reversing the input triggers many swaps; sorted input with early exit needs one pass.
 
-## Coding challenge — solved
+## Coding challenge - solved
 
 **Task:** Count bubble-sort comparisons.
 

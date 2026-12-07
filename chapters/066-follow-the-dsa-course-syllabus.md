@@ -12,13 +12,13 @@ Milestones: (1) implement a search/sort pair; (2) implement a stack and queue; (
 
 A study checklist has O(1) runtime relative to the algorithm; it improves repeatability.
 
-## Practice — solved
+## Practice - solved
 
 **Question:** Which should be learned before Dijkstra implementation? Answer: weighted graph representation, relaxation, priority queues, and the nonnegative-edge precondition.
 
 **Answer:** Use the stated precondition and trace; the worked example gives one concrete check. Explain not only what the answer is, but why another tempting choice might fail.
 
-## Coding challenge — solved
+## Coding challenge - solved
 
 **Task:** Create a self-check checklist for algorithm study.
 

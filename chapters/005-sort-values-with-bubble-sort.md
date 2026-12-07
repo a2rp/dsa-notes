@@ -12,11 +12,11 @@ Bubble sort repeatedly compares adjacent values and swaps an out-of-order pair. 
 
 O(n²) average/worst time, O(n) best time with early exit, O(1) extra space.
 
-## Practice — solved
+## Practice - solved
 
 **Question:** How many comparisons does an unoptimized bubble sort make for n values? Answer: (n-1)+(n-2)+...+1 = n(n-1)/2, which is O(n²).
 
-## Coding challenge — solved
+## Coding challenge - solved
 
 **Task:** Implement ascending bubble sort with early exit.
 

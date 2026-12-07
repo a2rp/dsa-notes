@@ -12,13 +12,13 @@ Singly: A→B→C→null. Doubly: null←A⇄B⇄C→null. Circular: A→B→C�
 
 A circular traversal is O(k) for k visits; it must have a known visit count or explicit stop condition.
 
-## Practice — solved
+## Practice - solved
 
 **Question:** Which shape supports reverse traversal? Answer: a doubly linked list, because each node has a previous link.
 
 **Answer:** The explanation above gives the rule and its edge cases; verify it by tracing the supplied small example.
 
-## Coding challenge — solved
+## Coding challenge - solved
 
 **Task:** For a music playlist that repeatedly loops, explain a fitting representation.
 

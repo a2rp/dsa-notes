@@ -12,11 +12,11 @@ Input [4,2,2,1] gives counts [0,1,2,0,1], reconstructed as [1,2,2,4].
 
 O(n + k) time and O(k) extra space, where k is the key range.
 
-## Practice — solved
+## Practice - solved
 
 **Question:** When is counting sort a poor choice? Answer: when the key range is enormous compared with the number of items, because count-array space is O(range).
 
-## Coding challenge — solved
+## Coding challenge - solved
 
 **Task:** Sort nonnegative integers by frequency and reject negative input.
 

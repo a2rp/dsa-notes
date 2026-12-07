@@ -12,13 +12,13 @@ For 32-bit integers processed 8 bits per pass, there are 4 digit passes; each pa
 
 O(d(n+b)) time and O(n+b) auxiliary space.
 
-## Practice — solved
+## Practice - solved
 
 **Question:** Is radix sort a comparison sort? Answer: no; it processes digit groups, so the comparison-sort lower bound does not apply.
 
 **Answer:** For 32-bit integers processed 8 bits per pass, there are 4 digit passes; each pass processes the full input and 256 buckets.
 
-## Coding challenge — solved
+## Coding challenge - solved
 
 **Task:** Estimate passes for 6 decimal digits using one decimal digit per pass. Answer: d=6.
 

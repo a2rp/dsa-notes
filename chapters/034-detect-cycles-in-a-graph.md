@@ -12,13 +12,13 @@ Undirected triangle 0–1–2–0 has a cycle; a chain 0–1–2 does not.
 
 O(V+E) time and O(V) visited state plus up to O(V) recursion.
 
-## Practice — solved
+## Practice - solved
 
 **Question:** In undirected DFS, why ignore the parent edge? Answer: it is the same edge used to enter the current node, not a cycle.
 
 **Answer:** See the worked trace and the rule above; for graph questions, make edge direction, weights, and connectivity assumptions explicit.
 
-## Coding challenge — solved
+## Coding challenge - solved
 
 **Task:** Detect an undirected cycle using DFS and parent tracking.
 

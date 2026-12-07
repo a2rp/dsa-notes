@@ -12,13 +12,13 @@ Insert {"tea":2, "rice":1}; lookup "tea" returns 2. A hash value chooses a bucke
 
 Expected O(n) total word updates; worst case can reach O(n²) with pathological collisions.
 
-## Practice — solved
+## Practice - solved
 
 **Question:** Does a hash collision mean two keys are equal? Answer: no; it means they map to the same bucket or hash value, and equality must still be checked.
 
 **Answer:** The explanation above gives the rule and its edge cases; verify it by tracing the supplied small example.
 
-## Coding challenge — solved
+## Coding challenge - solved
 
 **Task:** Count each word's frequency.
 

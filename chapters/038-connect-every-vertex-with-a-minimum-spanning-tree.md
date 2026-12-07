@@ -12,13 +12,13 @@ For triangle edges A-B=1, B-C=2, A-C=5, choose weights 1 and 2; total is 3.
 
 Prim and Kruskal commonly run in O(E log V) or O(E log E), depending on representation.
 
-## Practice — solved
+## Practice - solved
 
 **Question:** Does an MST contain a cycle? Answer: no; removing any cycle edge keeps connectivity and lowers or preserves cost.
 
 **Answer:** See the worked trace and the rule above; for graph questions, make edge direction, weights, and connectivity assumptions explicit.
 
-## Coding challenge — solved
+## Coding challenge - solved
 
 **Task:** How many edges does an MST on V vertices have? Answer: V−1 when connected.
 

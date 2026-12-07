@@ -1,4 +1,4 @@
-﻿# Chapter 075 - Recognize Classic Dynamic Programming Patterns
+# Chapter 075 - Recognize Classic Dynamic Programming Patterns
 
 ## A DP problem has states and transitions
 
@@ -100,7 +100,7 @@ In 0/1 knapsack each item can be used once. When using a one-dimensional capacit
 
 If movement is allowed only right and down, paths to a cell can come from above or from the left: dp[r][c] = dp[r-1][c] + dp[r][c-1], with blocked cells set to zero. This is a simple two-dimensional DP pattern.
 
-## Exercises — solved
+## Exercises - solved
 
 1. Is a subsequence required to be contiguous?  
    **Answer:** No. Elements keep their relative order, but may have gaps.
@@ -114,7 +114,7 @@ If movement is allowed only right and down, paths to a cell can come from above 
 4. Is taking the largest available coin always optimal?  
    **Answer:** No. With denominations [1, 3, 4] and amount 6, greedy uses three coins while the optimum uses two.
 
-## Coding challenge — solved
+## Coding challenge - solved
 
 **Task:** Return the minimum number of coins for an amount, or -1 if impossible.
 

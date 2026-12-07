@@ -12,13 +12,13 @@ In A→{B,C}, B and C have depth 1; if B has child D, D has depth 2. A tree with
 
 Each node is visited once: O(n) time and O(h) recursion stack, where h is height.
 
-## Practice — solved
+## Practice - solved
 
 **Question:** Can a tree contain a cycle? Answer: no; a cycle would create a second path around the hierarchy and violate the tree definition.
 
 **Answer:** The rule and trace above show the result. State the shape or input assumptions when explaining tree complexity; height, not just node count, controls many operations.
 
-## Coding challenge — solved
+## Coding challenge - solved
 
 **Task:** Count leaves in a binary tree.
 

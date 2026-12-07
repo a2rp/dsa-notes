@@ -12,13 +12,13 @@ In [8,4,9,2], target 9 needs 3 comparisons; target 7 needs 4.
 
 Best O(1), worst O(n) time; O(1) extra space.
 
-## Practice — solved
+## Practice - solved
 
 **Question:** When can linear search be preferable to binary search? Answer: on unsorted data, tiny data, or data that changes often enough that sorting would not pay off.
 
 **Answer:** In [8,4,9,2], target 9 needs 3 comparisons; target 7 needs 4.
 
-## Coding challenge — solved
+## Coding challenge - solved
 
 **Task:** Return the comparison count for a target at index i. Answer: i+1, if found by first-occurrence scan.
 

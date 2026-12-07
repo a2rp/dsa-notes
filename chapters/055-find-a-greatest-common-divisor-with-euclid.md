@@ -12,13 +12,13 @@ gcd(48,18): (48,18) → (18,12) → (12,6) → (6,0); answer 6.
 
 O(log min(a,b)) time and O(1) extra space.
 
-## Practice — solved
+## Practice - solved
 
 **Question:** Why does replacing (a,b) with (b,a mod b) preserve the common divisors? Answer: a multiple of b plus the remainder reconstructs a, so divisors common to a,b are common to b,remainder and vice versa.
 
 **Answer:** The answer follows from the state or invariant described above. Test the boundary values and make the assumptions explicit before generalizing the result.
 
-## Coding challenge — solved
+## Coding challenge - solved
 
 **Task:** Implement iterative GCD.
 

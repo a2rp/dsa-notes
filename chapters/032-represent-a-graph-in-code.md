@@ -12,13 +12,13 @@ Edges 0–1, 0–2, 1–2 yield lists 0:[1,2], 1:[0,2], 2:[0,1].
 
 Build an adjacency list in O(V+E); iterate all neighbors in O(V+E).
 
-## Practice — solved
+## Practice - solved
 
 **Question:** Which representation is usually better for a sparse graph? Answer: adjacency lists.
 
 **Answer:** See the worked trace and the rule above; for graph questions, make edge direction, weights, and connectivity assumptions explicit.
 
-## Coding challenge — solved
+## Coding challenge - solved
 
 **Task:** Build an undirected adjacency list and print neighbors.
 

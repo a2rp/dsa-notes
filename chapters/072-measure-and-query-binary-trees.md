@@ -1,4 +1,4 @@
-﻿# Chapter 072 - Measure and Query Binary Trees
+# Chapter 072 - Measure and Query Binary Trees
 
 ## Level-order traversal
 
@@ -84,7 +84,7 @@ For a binary search tree, LCA can be found by comparing key values: move left if
 
 Consider a tree with root 1, left child 2, right child 3, and node 2 having children 4 and 5. Its level order is [[1], [2, 3], [4, 5]]. Height is 3 nodes. The diameter is 3 edges, along 4 -> 2 -> 1 -> 3. The LCA of 4 and 5 is 2; the LCA of 4 and 3 is 1.
 
-## Exercises — solved
+## Exercises - solved
 
 1. How is the height convention in this chapter defined?  
    **Answer:** By number of nodes on the longest root-to-leaf path; an empty tree has height 0.
@@ -95,7 +95,7 @@ Consider a tree with root 1, left child 2, right child 3, and node 2 having chil
 3. What data structure naturally supports level-order traversal?  
    **Answer:** A FIFO queue, which processes earlier levels before later ones.
 
-## Coding challenge — solved
+## Coding challenge - solved
 
 **Task:** Return the number of nodes at each level for a binary tree.
 
