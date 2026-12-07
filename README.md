@@ -48,6 +48,8 @@ Every chapter has a plain-language explanation, worked examples, practice questi
 
 - [Chapter 021 - Track Unique Values with a Hash Set](./chapters/021-track-unique-values-with-a-hash-set.md)
 
+- [Chapter 022 - Map Keys to Values](./chapters/022-map-keys-to-values.md)
+
 ## Study sequence
 
 1. Build the foundations and learn to trace algorithms.
