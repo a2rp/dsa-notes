@@ -46,6 +46,8 @@ Every chapter has a plain-language explanation, worked examples, practice questi
 
 - [Chapter 020 - Store Keys in a Hash Table](./chapters/020-store-keys-in-a-hash-table.md)
 
+- [Chapter 021 - Track Unique Values with a Hash Set](./chapters/021-track-unique-values-with-a-hash-set.md)
+
 ## Study sequence
 
 1. Build the foundations and learn to trace algorithms.
