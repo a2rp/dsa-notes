@@ -22,6 +22,8 @@ Every chapter has a plain-language explanation, worked examples, practice questi
 
 - [Chapter 008 - Partition Data with Quick Sort](./chapters/008-partition-data-with-quick-sort.md)
 
+- [Chapter 009 - Sort a Small Integer Range with Counting Sort](./chapters/009-sort-a-small-integer-range-with-counting-sort.md)
+
 ## Study sequence
 
 1. Build the foundations and learn to trace algorithms.
