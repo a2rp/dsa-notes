@@ -130,6 +130,8 @@ Every chapter has a plain-language explanation, worked examples, practice questi
 
 - [Chapter 062 - Make Local Choices with Greedy Algorithms](./chapters/062-make-local-choices-with-greedy-algorithms.md)
 
+- [Chapter 063 - Learn from Worked DSA Examples](./chapters/063-learn-from-worked-dsa-examples.md)
+
 ## Study sequence
 
 1. Build the foundations and learn to trace algorithms.
