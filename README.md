@@ -74,6 +74,7 @@ This course contains 76 chapters. Each chapter includes an original explanation,
 - [Chapter 066 - Follow the DSA Course Syllabus](./chapters/066-follow-the-dsa-course-syllabus.md)
 - [Chapter 067 - Plan a Practical DSA Study Schedule](./chapters/067-plan-a-practical-dsa-study-schedule.md)
 - [Chapter 068 - Prioritize Work with Heaps](./chapters/068-prioritize-work-with-heaps.md)
+- [Chapter 069 - Explore Recursion and Backtracking](./chapters/069-explore-recursion-and-backtracking.md)
 
 ## How to study
 
@@ -88,4 +89,5 @@ This course contains 76 chapters. Each chapter includes an original explanation,
 Foundations and arrays -> sorting and searching -> linked lists and containers -> trees -> graphs and graph algorithms -> complexity -> greedy and dynamic programming -> review and a paced study plan.
 
 Complexity describes growth as input size increases; actual runtime also depends on hardware, compiler, and data.
+
 
