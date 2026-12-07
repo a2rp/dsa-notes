@@ -62,6 +62,8 @@ Every chapter has a plain-language explanation, worked examples, practice questi
 
 - [Chapter 028 - Store a Complete Binary Tree in an Array](./chapters/028-store-a-complete-binary-tree-in-an-array.md)
 
+- [Chapter 029 - Organize Ordered Keys with a Binary Search Tree](./chapters/029-organize-ordered-keys-with-a-binary-search-tree.md)
+
 ## Study sequence
 
 1. Build the foundations and learn to trace algorithms.
