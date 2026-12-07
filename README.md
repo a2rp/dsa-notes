@@ -90,6 +90,8 @@ Every chapter has a plain-language explanation, worked examples, practice questi
 
 - [Chapter 042 - Augment Flow with Ford–Fulkerson](./chapters/042-augment-flow-with-ford-fulkerson.md)
 
+- [Chapter 043 - Find Augmenting Paths with Edmonds–Karp](./chapters/043-find-augmenting-paths-with-edmonds-karp.md)
+
 ## Study sequence
 
 1. Build the foundations and learn to trace algorithms.
