@@ -78,6 +78,8 @@ Every chapter has a plain-language explanation, worked examples, practice questi
 
 - [Chapter 036 - Find Nonnegative Shortest Paths with Dijkstra](./chapters/036-find-nonnegative-shortest-paths-with-dijkstra.md)
 
+- [Chapter 037 - Handle Negative Edges with Bellman–Ford](./chapters/037-handle-negative-edges-with-bellman-ford.md)
+
 ## Study sequence
 
 1. Build the foundations and learn to trace algorithms.
