@@ -88,6 +88,8 @@ Every chapter has a plain-language explanation, worked examples, practice questi
 
 - [Chapter 041 - Model Maximum Flow in a Capacity Network](./chapters/041-model-maximum-flow-in-a-capacity-network.md)
 
+- [Chapter 042 - Augment Flow with Ford–Fulkerson](./chapters/042-augment-flow-with-ford-fulkerson.md)
+
 ## Study sequence
 
 1. Build the foundations and learn to trace algorithms.
