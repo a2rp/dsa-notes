@@ -14,6 +14,8 @@ Every chapter has a plain-language explanation, worked examples, practice questi
 
 - [Chapter 004 - Store Values in an Array](./chapters/004-store-values-in-an-array.md)
 
+- [Chapter 005 - Sort Values with Bubble Sort](./chapters/005-sort-values-with-bubble-sort.md)
+
 ## Study sequence
 
 1. Build the foundations and learn to trace algorithms.
