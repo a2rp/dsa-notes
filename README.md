@@ -134,6 +134,8 @@ Every chapter has a plain-language explanation, worked examples, practice questi
 
 - [Chapter 064 - Practice DSA with Solved Exercises](./chapters/064-practice-dsa-with-solved-exercises.md)
 
+- [Chapter 065 - Check Understanding with a Solved DSA Quiz](./chapters/065-check-understanding-with-a-solved-dsa-quiz.md)
+
 ## Study sequence
 
 1. Build the foundations and learn to trace algorithms.
