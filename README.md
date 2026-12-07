@@ -94,6 +94,8 @@ Every chapter has a plain-language explanation, worked examples, practice questi
 
 - [Chapter 044 - Measure Growth with Time Complexity](./chapters/044-measure-growth-with-time-complexity.md)
 
+- [Chapter 045 - Analyze Bubble Sort Complexity](./chapters/045-analyze-bubble-sort-complexity.md)
+
 ## Study sequence
 
 1. Build the foundations and learn to trace algorithms.
