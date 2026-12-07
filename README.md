@@ -128,6 +128,8 @@ Every chapter has a plain-language explanation, worked examples, practice questi
 
 - [Chapter 061 - Recognize and Design Dynamic Programming](./chapters/061-recognize-and-design-dynamic-programming.md)
 
+- [Chapter 062 - Make Local Choices with Greedy Algorithms](./chapters/062-make-local-choices-with-greedy-algorithms.md)
+
 ## Study sequence
 
 1. Build the foundations and learn to trace algorithms.
