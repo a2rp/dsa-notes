@@ -93,3 +93,7 @@ int binarySearch(const vector<int>& a, int target) {
 ## A practical review checklist
 
 Before accepting an algorithm, record its input assumptions, correctness argument, worst-case time, auxiliary space, and important edge cases. Keep those claims tied to the actual implementation.
+
+## References
+
+- [Princeton Algorithms: Analysis of Algorithms](https://algs4.cs.princeton.edu/14analysis/)
