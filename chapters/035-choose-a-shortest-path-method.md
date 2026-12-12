@@ -31,3 +31,7 @@ int main(){cout<<"Unweighted: BFS\\nNonnegative weights: Dijkstra\\nNegative edg
 ```
 
 **Test:** Include disconnected vertices and a graph with only one vertex. For weighted algorithms, test ties and the weight constraints stated in the core idea.
+
+## References
+
+- [Princeton Algorithms: Shortest Paths](https://algs4.cs.princeton.edu/44sp/)

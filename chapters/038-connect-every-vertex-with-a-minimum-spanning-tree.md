@@ -31,3 +31,7 @@ int main(){cout<<"A spanning tree on V connected vertices has V-1 edges.\\n";}
 ```
 
 **Test:** Include disconnected vertices and a graph with only one vertex. For weighted algorithms, test ties and the weight constraints stated in the core idea.
+
+## References
+
+- [Princeton Algorithms: Minimum Spanning Trees](https://algs4.cs.princeton.edu/43mst/)

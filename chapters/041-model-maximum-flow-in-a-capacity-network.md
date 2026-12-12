@@ -34,3 +34,7 @@ int main(){cout<<bottleneck({7,3,5});}
 ```
 
 **Test:** Include disconnected vertices and a graph with only one vertex. For weighted algorithms, test ties and the weight constraints stated in the core idea.
+
+## References
+
+- [Princeton Algorithms: Maximum Flow](https://algs4.cs.princeton.edu/64maxflow/)

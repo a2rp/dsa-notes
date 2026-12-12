@@ -35,3 +35,7 @@ int main(){vector<vector<int>>r{{0,3,2,0},{0,0,1,2},{0,0,0,3},{0,0,0,0}};cout<<m
 ```
 
 **Test:** Include disconnected vertices and a graph with only one vertex. For weighted algorithms, test ties and the weight constraints stated in the core idea.
+
+## References
+
+- [Princeton Algorithms: Maximum Flow](https://algs4.cs.princeton.edu/64maxflow/)

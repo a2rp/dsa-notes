@@ -34,3 +34,7 @@ int main(){N c{30,1,nullptr,nullptr},b{20,2,nullptr,&c},a{10,3,nullptr,&b};N*roo
 ```
 
 **Check:** Trace a tiny tree by hand, then try empty, single-node, balanced, and skewed shapes. For pointer-based examples, keep node lifetimes valid.
+
+## References
+
+- [NIST: AVL tree](https://www.nist.gov/dads/HTML/avltree.html)

@@ -33,3 +33,7 @@ int main(){vector<int>a{4,2,2,1};countSort(a,5);for(int x:a)cout<<x<<' ';}
 ```
 
 **Takeaway:** Report assumptions, input size parameters (such as n, k, or d), time, and auxiliary space. An asymptotic class is a growth description, not a promise of exact runtime.
+
+## References
+
+- [NIST Dictionary of Algorithms and Data Structures](https://www.nist.gov/dads)

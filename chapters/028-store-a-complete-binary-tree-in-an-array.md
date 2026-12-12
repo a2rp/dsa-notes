@@ -32,3 +32,7 @@ int main(){for(int i=0;i<5;++i)cout<<i<<" -> "<<parentIndex(i)<<'\\n';}
 ```
 
 **Check:** Trace a tiny tree by hand, then try empty, single-node, balanced, and skewed shapes. For pointer-based examples, keep node lifetimes valid.
+
+## References
+
+- [Princeton Algorithms: Binary Heaps](https://algs4.cs.princeton.edu/24pq/)

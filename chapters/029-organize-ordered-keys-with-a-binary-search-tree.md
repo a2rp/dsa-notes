@@ -34,3 +34,7 @@ int main(){N*r=nullptr;for(int x:{8,3,10,1})r=insert(r,x);std::cout<<find(r,10)<
 ```
 
 **Check:** Trace a tiny tree by hand, then try empty, single-node, balanced, and skewed shapes. For pointer-based examples, keep node lifetimes valid.
+
+## References
+
+- [Princeton Algorithms: Binary Search Trees](https://algs4.cs.princeton.edu/32bst/)

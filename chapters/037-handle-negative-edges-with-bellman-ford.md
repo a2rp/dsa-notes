@@ -33,3 +33,7 @@ int main(){int n=3,s=0;vector<E>e{{0,1,4},{0,2,5},{2,1,-3}};const long long I=1L
 ```
 
 **Test:** Include disconnected vertices and a graph with only one vertex. For weighted algorithms, test ties and the weight constraints stated in the core idea.
+
+## References
+
+- [Princeton Algorithms: Shortest Paths](https://algs4.cs.princeton.edu/44sp/)

@@ -33,3 +33,7 @@ int main(){vector<vector<int>>g{{1,2},{0,2},{0,1}};vector<bool>s(g.size());cout<
 ```
 
 **Test:** Include disconnected vertices and a graph with only one vertex. For weighted algorithms, test ties and the weight constraints stated in the core idea.
+
+## References
+
+- [Princeton Algorithms: Graphs](https://algs4.cs.princeton.edu/41graph/)

@@ -34,3 +34,7 @@ int main(){vector<vector<int>>g{{1,2},{0,3},{0},{1}};for(int x:bfs(g,0))cout<<x<
 ```
 
 **Test:** Include disconnected vertices and a graph with only one vertex. For weighted algorithms, test ties and the weight constraints stated in the core idea.
+
+## References
+
+- [Princeton Algorithms: Graphs](https://algs4.cs.princeton.edu/41graph/)

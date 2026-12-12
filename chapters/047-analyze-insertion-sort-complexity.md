@@ -33,3 +33,7 @@ int main(){cout<<shifts({4,3,2,1});}
 ```
 
 **Takeaway:** Report assumptions, input size parameters (such as n, k, or d), time, and auxiliary space. An asymptotic class is a growth description, not a promise of exact runtime.
+
+## References
+
+- [Princeton Algorithms: Elementary Sorts](https://algs4.cs.princeton.edu/21elementary/)

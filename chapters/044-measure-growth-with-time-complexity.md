@@ -33,3 +33,7 @@ int main(){cout<<boolalpha<<has({1,4,8},4);}
 ```
 
 **Takeaway:** Report assumptions, input size parameters (such as n, k, or d), time, and auxiliary space. An asymptotic class is a growth description, not a promise of exact runtime.
+
+## References
+
+- [Princeton Algorithms: Analysis of Algorithms](https://algs4.cs.princeton.edu/14analysis/)
