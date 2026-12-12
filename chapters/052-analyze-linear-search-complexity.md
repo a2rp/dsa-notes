@@ -33,3 +33,7 @@ int main(){cout<<comparisons({8,4,9,2},9);}
 ```
 
 **Takeaway:** Report assumptions, input size parameters (such as n, k, or d), time, and auxiliary space. An asymptotic class is a growth description, not a promise of exact runtime.
+
+## References
+
+- [NIST: Sequential search](https://www.nist.gov/dads/HTML/sequentialSearch.html)

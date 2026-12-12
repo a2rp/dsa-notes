@@ -171,3 +171,7 @@ A bridge is an undirected edge whose removal increases the number of connected c
 | Merge connectivity groups | DSU |
 | Partition directed graph into mutual-reachability groups | Strongly connected components |
 | Identify fragile links or vertices | Bridges and articulation points |
+
+## References
+
+- [Princeton Algorithms: Graphs](https://algs4.cs.princeton.edu/41graph/)

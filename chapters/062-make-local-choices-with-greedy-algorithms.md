@@ -34,3 +34,7 @@ int main(){cout<<schedule({{1,3},{2,5},{3,4},{4,6}});}
 ```
 
 **Checkpoint:** Modify one input, predict the output before running, and test empty or smallest valid input wherever the task permits it.
+
+## References
+
+- [Princeton Algorithms: Greedy Algorithms](https://algs4.cs.princeton.edu/)

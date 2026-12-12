@@ -123,3 +123,7 @@ Use minCoins above. For coins [2, 5, 7] and amount 11, the result is 3 (2 + 2 + 
 ## Designing a DP solution
 
 Write down the state in one sentence. Then state how the answer depends on smaller states, list base cases, choose an evaluation order, and test empty or smallest inputs. If the task asks for the actual chosen path or items, save decisions or reconstruct them from the table.
+
+## References
+
+- [MIT Introduction to Algorithms course materials](https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-fall-2011/pages/lecture-notes/)

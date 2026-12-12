@@ -33,3 +33,7 @@ int main(){cout<<boolalpha<<isSorted({1,2,2,5})<<' '<<isSorted({1,4,3});}
 ```
 
 **Check:** Run the supplied example and compare it with a hand calculation. Then test the smallest legal input and a case where the optimal/expected answer is not the greedy-looking first choice.
+
+## References
+
+- [MIT Introduction to Algorithms course materials](https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-fall-2011/pages/lecture-notes/)

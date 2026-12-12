@@ -33,3 +33,7 @@ int main(){int n=10;vector<long long>memo(n+1,-1);cout<<fib(n,memo);}
 ```
 
 **Check:** Run the supplied example and compare it with a hand calculation. Then test the smallest legal input and a case where the optimal/expected answer is not the greedy-looking first choice.
+
+## References
+
+- [MIT Introduction to Algorithms course materials](https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-fall-2011/pages/lecture-notes/)

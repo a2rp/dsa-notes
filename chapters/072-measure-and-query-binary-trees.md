@@ -132,3 +132,7 @@ For the worked tree, the result is [1, 2, 2]. Time is O(n); auxiliary queue spac
 | Level-order traversal | O(n) | O(w) |
 | Height and diameter together | O(n) | O(h) recursion |
 | General binary-tree LCA | O(n) | O(h) recursion |
+
+## References
+
+- [Princeton Algorithms: Binary Search Trees](https://algs4.cs.princeton.edu/32bst/)

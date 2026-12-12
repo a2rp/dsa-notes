@@ -132,3 +132,7 @@ Use findAllKmp above. For text "aaaaa" and pattern "aa", the answer is [0, 1, 2,
 | Trie | Insert or test a string | O(length) |
 | KMP | Find pattern in text | O(n + m) |
 | Rabin-Karp | Expected search | O(n + m), collision-dependent worst case |
+
+## References
+
+- [Princeton Algorithms: Tries](https://algs4.cs.princeton.edu/52trie/)

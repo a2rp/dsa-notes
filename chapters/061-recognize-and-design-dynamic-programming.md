@@ -34,3 +34,7 @@ int main(){cout<<maxSubarray({-2,3,-1,4,-5});}
 ```
 
 **Checkpoint:** Modify one input, predict the output before running, and test empty or smallest valid input wherever the task permits it.
+
+## References
+
+- [MIT Introduction to Algorithms course materials](https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-fall-2011/pages/lecture-notes/)

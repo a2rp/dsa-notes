@@ -32,3 +32,7 @@ int main(){vector<char>key{'B','A','C','D'},answer{'B','A','B','D'};int score=0;
 ```
 
 **Checkpoint:** Modify one input, predict the output before running, and test empty or smallest valid input wherever the task permits it.
+
+## References
+
+- [NIST Dictionary of Algorithms and Data Structures](https://www.nist.gov/dads)

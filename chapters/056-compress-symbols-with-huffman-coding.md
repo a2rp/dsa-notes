@@ -37,3 +37,7 @@ int main(){priority_queue<N*,vector<N*>,C>q;for(auto [c,f]:vector<pair<char,int>
 ```
 
 **Check:** Run the supplied example and compare it with a hand calculation. Then test the smallest legal input and a case where the optimal/expected answer is not the greedy-looking first choice.
+
+## References
+
+- [Princeton Algorithms: Data Compression](https://algs4.cs.princeton.edu/55compression/)

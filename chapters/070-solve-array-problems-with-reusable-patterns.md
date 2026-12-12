@@ -166,3 +166,7 @@ For [1, 3, -1, -3, 5, 3, 6, 7] with k = 3, the result is [3, 3, 5, 5, 6, 7]. Com
 ## Complexity habit
 
 Explain both the invariant and why each pointer or index moves only a bounded number of times. That is often the key argument for a linear-time solution.
+
+## References
+
+- [Princeton Algorithms: Fundamentals](https://algs4.cs.princeton.edu/11model/)

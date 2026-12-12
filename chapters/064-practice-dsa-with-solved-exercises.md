@@ -34,3 +34,7 @@ int main(){cout<<boolalpha<<twoSum({3,8,1,6},9)<<' '<<twoSum({3,8},20);}
 ```
 
 **Checkpoint:** Modify one input, predict the output before running, and test empty or smallest valid input wherever the task permits it.
+
+## References
+
+- [Princeton Algorithms, 4th Edition](https://algs4.cs.princeton.edu/home/)

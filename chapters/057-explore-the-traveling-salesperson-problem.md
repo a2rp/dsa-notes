@@ -35,3 +35,7 @@ int main(){vector<vector<int>>d{{0,2,4},{2,0,3},{4,3,0}};cout<<tsp(d);}
 ```
 
 **Check:** Run the supplied example and compare it with a hand calculation. Then test the smallest legal input and a case where the optimal/expected answer is not the greedy-looking first choice.
+
+## References
+
+- [MIT Introduction to Algorithms course materials](https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-fall-2011/pages/lecture-notes/)

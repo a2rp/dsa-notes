@@ -33,3 +33,7 @@ int main(){vector<string>done{"arrays","binary search","BFS"};vector<string>next
 ```
 
 **Checkpoint:** Modify one input, predict the output before running, and test empty or smallest valid input wherever the task permits it.
+
+## References
+
+- [MIT Introduction to Algorithms course materials](https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-fall-2011/)

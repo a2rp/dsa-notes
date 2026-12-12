@@ -120,3 +120,7 @@ For [2, 1, 5, 3], rangeSum(2, 4) is 9. After setting position 3 to 7, rangeSum(2
 | Fenwick tree | O(log n) | O(log n) | Point updates and prefix/range sums |
 | Segment tree | O(log n) | O(log n) | Flexible summaries and updates |
 | Sparse table | Not efficient | O(1) for min/max | Static idempotent queries |
+
+## References
+
+- [CP-Algorithms: Fenwick Tree](https://cp-algorithms.com/data_structures/fenwick.html)

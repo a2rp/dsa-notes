@@ -192,3 +192,7 @@ For [5, 1, 9, 3, 7] and k = 3, the answer is [9, 7, 5]. Time is O(n log k), extr
 | Insert or remove root | O(log n) |
 | Build heap bottom-up | O(n) |
 | Heap sort | O(n log n) time, O(1) extra array space |
+
+## References
+
+- [Princeton Algorithms: Priority Queues](https://algs4.cs.princeton.edu/24pq/)

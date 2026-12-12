@@ -34,3 +34,7 @@ int main(){for(int x:uniqueFirst({2,7,2,4,7}))cout<<x<<' ';}
 ```
 
 **Checkpoint:** Modify one input, predict the output before running, and test empty or smallest valid input wherever the task permits it.
+
+## References
+
+- [Princeton Algorithms, 4th Edition](https://algs4.cs.princeton.edu/home/)

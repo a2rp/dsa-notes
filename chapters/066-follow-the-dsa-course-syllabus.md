@@ -32,3 +32,7 @@ int main(){array<const char*,5>checks{"Define input/output","State assumptions",
 ```
 
 **Checkpoint:** Modify one input, predict the output before running, and test empty or smallest valid input wherever the task permits it.
+
+## References
+
+- [Princeton Algorithms, 4th Edition](https://algs4.cs.princeton.edu/home/)

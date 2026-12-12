@@ -155,3 +155,7 @@ For [1, 2, 3], there are 3! = 6 permutations. The running time is O(n · n!) whe
 ## Complexity reminder
 
 Backtracking complexity depends on the number of states explored and work per state. State-space pruning can greatly improve practical performance, but it does not always change the worst-case exponential bound.
+
+## References
+
+- [MIT Introduction to Algorithms course materials](https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-fall-2011/pages/lecture-notes/)

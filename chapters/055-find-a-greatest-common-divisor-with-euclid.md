@@ -33,3 +33,7 @@ int main(){cout<<gcdValue(48,18)<<' '<<gcdValue(-21,14);}
 ```
 
 **Check:** Run the supplied example and compare it with a hand calculation. Then test the smallest legal input and a case where the optimal/expected answer is not the greedy-looking first choice.
+
+## References
+
+- [NIST Dictionary of Algorithms and Data Structures](https://www.nist.gov/dads)
