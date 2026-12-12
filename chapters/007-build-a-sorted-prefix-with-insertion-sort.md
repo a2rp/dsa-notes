@@ -37,3 +37,7 @@ int main(){vector<int>a{7,4,5,2};insertionSort(a);for(int x:a)cout<<x<<' ';}
 ```
 
 **How to check it:** Trace the supplied example, then test an empty sequence, a single item, duplicates, and values already in order. For algorithms with preconditions, validate or document those preconditions before calling the function.
+
+## References
+
+- [Princeton Algorithms: Elementary Sorts](https://algs4.cs.princeton.edu/21elementary/)

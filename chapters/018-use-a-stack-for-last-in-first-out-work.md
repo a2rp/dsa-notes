@@ -34,3 +34,7 @@ int main(){cout<<reverseText("stack");}
 ```
 
 **Test cases to try:** empty input, a single value, repeated values, and a value that is absent. Check ownership and boundary conditions before using pointers or container accessors.
+
+## References
+
+- [Princeton Algorithms: Stacks and Queues](https://algs4.cs.princeton.edu/13stacks/)

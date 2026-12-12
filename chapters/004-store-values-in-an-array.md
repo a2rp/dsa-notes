@@ -35,3 +35,7 @@ int main() { for (int x : reversed({1, 2, 3, 4})) cout << x << ' '; }
 ```
 
 **Why it works:** The implementation follows the stated operation directly, handles the example input, and keeps its state limited to the values described above. Test empty, one-element, duplicate, and already-ordered inputs where relevant.
+
+## References
+
+- [NIST: Array data structure](https://www.nist.gov/dads/HTML/array.html)

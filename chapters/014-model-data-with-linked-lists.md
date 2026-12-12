@@ -34,3 +34,7 @@ int main(){auto h=make_unique<Node>(12);h->next=make_unique<Node>(7);h->next->ne
 ```
 
 **Test cases to try:** empty input, a single value, repeated values, and a value that is absent. Check ownership and boundary conditions before using pointers or container accessors.
+
+## References
+
+- [NIST: Linked list](https://www.nist.gov/dads/HTML/linkedList.html)

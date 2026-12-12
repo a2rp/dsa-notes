@@ -33,3 +33,7 @@ int main(){N a{10,nullptr,nullptr},b{6,nullptr,nullptr},c{15,nullptr,nullptr};a.
 ```
 
 **Check:** Trace a tiny tree by hand, then try empty, single-node, balanced, and skewed shapes. For pointer-based examples, keep node lifetimes valid.
+
+## References
+
+- [Princeton Algorithms: Binary Search Trees](https://algs4.cs.princeton.edu/32bst/)

@@ -31,3 +31,7 @@ int main(){cout<<linearSearch({4,9,1,9},9)<<' '<<linearSearch({4,9,1},7);}
 ```
 
 **How to check it:** Trace the supplied example, then test an empty sequence, a single item, duplicates, and values already in order. For algorithms with preconditions, validate or document those preconditions before calling the function.
+
+## References
+
+- [NIST: Sequential search](https://www.nist.gov/dads/HTML/sequentialSearch.html)

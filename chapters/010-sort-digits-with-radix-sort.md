@@ -32,3 +32,7 @@ int main(){vector<int>a{170,45,75,90};radixSort(a);for(int x:a)cout<<x<<' ';}
 ```
 
 **How to check it:** Trace the supplied example, then test an empty sequence, a single item, duplicates, and values already in order. For algorithms with preconditions, validate or document those preconditions before calling the function.
+
+## References
+
+- [NIST Dictionary of Algorithms and Data Structures](https://www.nist.gov/dads)

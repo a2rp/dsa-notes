@@ -35,3 +35,7 @@ int main() { cout << sum({3, 5, 2}) << '\n'; }
 ```
 
 **Why it works:** The implementation follows the stated operation directly, handles the example input, and keeps its state limited to the values described above. Test empty, one-element, duplicate, and already-ordered inputs where relevant.
+
+## References
+
+- [Princeton Algorithms: Fundamentals](https://algs4.cs.princeton.edu/11model/)

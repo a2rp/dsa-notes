@@ -33,3 +33,7 @@ int main(){N d{4,nullptr,nullptr},b{2,&d,nullptr},c{3,nullptr,nullptr},a{1,&b,&c
 ```
 
 **Check:** Trace a tiny tree by hand, then try empty, single-node, balanced, and skewed shapes. For pointer-based examples, keep node lifetimes valid.
+
+## References
+
+- [NIST Dictionary of Algorithms and Data Structures](https://www.nist.gov/dads)

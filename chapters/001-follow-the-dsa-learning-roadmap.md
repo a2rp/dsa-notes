@@ -77,3 +77,7 @@ For `{8, -2, 11, 5}`, the result is `{-2, 11}`. The scan takes `O(n)` time and `
 ## Checkpoint
 
 Before moving on, explain a problem's input, output, assumptions, edge cases, and expected time and space costs in your own words.
+
+## References
+
+- [Princeton Algorithms, 4th Edition](https://algs4.cs.princeton.edu/home/)

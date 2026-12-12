@@ -33,3 +33,7 @@ int main(){vector<int>a{4,2,4,7,2};unordered_set<int> seen;for(int x:a)if(seen.i
 ```
 
 **Test cases to try:** empty input, a single value, repeated values, and a value that is absent. Check ownership and boundary conditions before using pointers or container accessors.
+
+## References
+
+- [Princeton Algorithms: Hash Tables](https://algs4.cs.princeton.edu/34hash/)

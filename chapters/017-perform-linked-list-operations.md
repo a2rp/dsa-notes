@@ -35,3 +35,7 @@ int main(){unique_ptr<N> h;pushFront(h,9);pushFront(h,5);pushFront(h,2);cout<<ha
 ```
 
 **Test cases to try:** empty input, a single value, repeated values, and a value that is absent. Check ownership and boundary conditions before using pointers or container accessors.
+
+## References
+
+- [NIST: Linked list](https://www.nist.gov/dads/HTML/linkedList.html)

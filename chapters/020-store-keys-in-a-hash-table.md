@@ -34,3 +34,7 @@ int main(){vector<string>w{"red","blue","red","green","blue","red"};unordered_ma
 ```
 
 **Test cases to try:** empty input, a single value, repeated values, and a value that is absent. Check ownership and boundary conditions before using pointers or container accessors.
+
+## References
+
+- [Princeton Algorithms: Hash Tables](https://algs4.cs.princeton.edu/34hash/)

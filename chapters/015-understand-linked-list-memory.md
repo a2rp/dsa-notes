@@ -33,3 +33,7 @@ int main(){auto first=make_unique<Node>(3);first->next=make_unique<Node>(8);for(
 ```
 
 **Test cases to try:** empty input, a single value, repeated values, and a value that is absent. Check ownership and boundary conditions before using pointers or container accessors.
+
+## References
+
+- [NIST Dictionary of Algorithms and Data Structures](https://www.nist.gov/dads)

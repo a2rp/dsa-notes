@@ -32,3 +32,7 @@ int main(){Node a{"Intro",nullptr},b{"Verse",nullptr},c{"Outro",nullptr};a.next=
 ```
 
 **Test cases to try:** empty input, a single value, repeated values, and a value that is absent. Check ownership and boundary conditions before using pointers or container accessors.
+
+## References
+
+- [NIST Dictionary of Algorithms and Data Structures](https://www.nist.gov/dads)

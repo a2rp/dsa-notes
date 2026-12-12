@@ -32,3 +32,7 @@ int main(){vector<int>a{8,3,5,1,7};quickSort(a,0,(int)a.size()-1);for(int x:a)co
 ```
 
 **How to check it:** Trace the supplied example, then test an empty sequence, a single item, duplicates, and values already in order. For algorithms with preconditions, validate or document those preconditions before calling the function.
+
+## References
+
+- [Princeton Algorithms: Quicksort](https://algs4.cs.princeton.edu/23quicksort/)

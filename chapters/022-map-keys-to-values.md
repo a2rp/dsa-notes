@@ -33,3 +33,7 @@ int main(){vector<int>a{5,2,5,3,2,5};map<int,int> count;for(int x:a)++count[x];f
 ```
 
 **Test cases to try:** empty input, a single value, repeated values, and a value that is absent. Check ownership and boundary conditions before using pointers or container accessors.
+
+## References
+
+- [Princeton Algorithms: Hash Tables](https://algs4.cs.princeton.edu/34hash/)
